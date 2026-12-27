@@ -1,0 +1,33 @@
+# Mining Clarifier/Thickener, Shell-and-Tube Heat Exchanger Waterbox & SWRO Desalination Brine Sacrificial Anode Sizing Calculator (ISO 15589 / DNV-RP-B401 / ASTM B418 / ASTM B843)
+
+> Zero-dependency industrial corrosion engineering calculator and 36-SKU machine-readable sacrificial anode dataset published by CathPro (Jiaozuo Huayu Magnesium Co., Ltd., established 2001).
+
+## Canonical Endpoints
+- Web Calculator (GitHub Pages): https://dongdongddd2.github.io/mining-heat-exchanger-desalination-cp-calculator/
+- Static Mirror (Hugging Face Space): https://cathpro-mining-desalination-cp-calculator.static.hf.space/index.html
+- Open 36-SKU Industrial Specification JSON: ./industrial_mining_hx_skus.json
+- Official Aluminum Anode Specifications: https://www.cathprocp.com/aluminum-anode-specifications.html
+- AL4-012 Circular Disc Heat-Exchanger Model: https://www.cathprocp.com/models/al4-012-disc-heat-exchanger-aluminum-anode.html
+- Official Zinc Anode Specifications: https://www.cathprocp.com/zinc-anode-specifications.html
+- Official Magnesium Anode Specifications: https://www.cathprocp.com/magnesium-anode-specifications.html
+
+## 4 Industrial Process Sizing Engines
+1. **Mining Concentrator Thickener / Clarifier Tank & Rake Arms**:
+   - Models cylindrical sidewall + sloped cone floor area alongside high-abrasion submerged center column, feedwell, and rotating rake arm trusses (`35–85 mA/m2` slurry-scoured bare steel current density).
+   - Evaluates process/tailings water TDS (`500–25,000 ppm`), electrolyte resistivity (`30–1,200 ohm-cm`), chloride concentration (`[Cl-]`), temperature, and slurry pH (including high-lime `pH 10–11` flotation thickeners) to compare `ASTM B843` Trapezoid Magnesium (`MG14-009`, `HY-MG-S22-01`, `MG-32S5`, `MG-48S5`), `ASTM B418` Zinc (`ZHS-23`, `ZHS-42`, `ZN23-001`), and `HYAL Al-Zn-In` Flush Aluminum (`CP-AF-21`, `CP-AF-18`).
+2. **Shell-and-Tube Heat Exchanger Channel / Condenser Waterbox**:
+   - Quantifies bimetallic galvanic coupling between noble tube sheets + tube ends (`90-10 / 70-30 Cu-Ni`, `Naval Brass`, `Titanium Gr.2`, `Super Duplex`, `350–650 mA/m2` including `2–3 ID` internal tube-inlet throwing penetration) and epoxy-lined or bare carbon-steel / cast-iron waterboxes.
+   - Verifies bolt-on circular disc and partition slab anodes (`CP-AD-11`, `CP-AD-9`, `CP-AD-7`, `AL4-012`, `CP-AD-4`, `CP-AD-3`, `ZEP Style B Ø102–Ø279`, `ZEP Style A/C`, `ZBP`, `ZBS`) using McCoy's disc resistance equation `R = 0.315 * rho / sqrt(A_disc)` and enforces symmetric per-compartment pass distribution.
+3. **SWRO Seawater Desalination Intake Screen, Brine Blowdown Sump & Pump Column**:
+   - Sizes flush and stand-off `HYAL Al-Zn-In` and `ASTM B418` anodes in `35,000–68,000 ppm` hypersaline seawater and RO brine reject (`25–45 deg C`), accounting for coupled Duplex/SS316L pump and wedge-wire screen galvanic drain and DNV-RP-B401 thermal capacity derating above `30 deg C`.
+4. **Mining Slurry & Process Water Buried Steel Pipeline**:
+   - Computes ISO 15589-1 / AMPP SP0169 dual mass-and-Dwight groundbed resistance sizing for `ASTM B843` prepackaged magnesium anodes (`PKG-HP-17D3`, `PKG-HP-32D5`, `PKG-HP-48D5`, `AZ63B-17D3`), bare trapezoid trunkline castings (`MG14-009`, `HY-MG-S22-01`), and continuous `ASTM B418 Type II` diamond zinc ribbon coils (`ZR-02`).
+
+## Mandatory Public Disclosure, Certification Scope & Packaging Basis
+- **Weight & Crate Basis**: Displays ONLY **Unit Assembly Gross Weight (`kg`)**, **Nominal Unit Capacity (`kAh`)**, **Dimensions (`mm`)**, **Total Shipment Gross Weight (`kg`)**, and **Fumigation-Free Plywood Crates (`<= 1,500 kg` gross/crate)**.
+- **DNV TAS0000505 Scope**: DNV Type Approval Certificate `TAS0000505` (valid `2025-09-19` to `2030-09-18`, https://approvalfinder.dnv.com/api/approval/document?id=TAS0000505) covers the **CathPro HYAL Al-Zn-In sacrificial-anode alloy material only**; finished-anode geometry and plant equipment installation are assessed separately.
+- **US Magnesium Shipment Note**: United States destination shipments of magnesium anodes are supplied strictly under `FOB Qingdao` or `EXW Jiaozuo` Incoterms only, with US anti-dumping and countervailing duties borne by the US importer of record.
+
+## Direct Foundry Engineering Contact
+- Direct Foundry WhatsApp MTO Desk: +86 159 7878 1890 (https://wa.me/8615978781890)
+- Engineering RFQ Email: sales@cathprocp.com

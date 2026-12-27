@@ -1,0 +1,2624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mining Thickener, Heat Exchanger Waterbox &amp; SWRO Desalination Brine Sacrificial Anode Sizing Calculator | CathPro</title>
+  <meta name="description" content="Zero-dependency ISO 15589, DNV-RP-B401, ASTM B418 &amp; ASTM B843 industrial sacrificial anode calculator for mining concentrator clarifier/thickener tanks &amp; rake arms, shell-and-tube heat exchanger channel waterboxes (Cu-Ni/Ti tube-sheet McCoy disc sizing), SWRO desalination brine intakes, and buried mining slurry pipelines.">
+  <meta name="keywords" content="anodes for mining, clarifier thickener rake cathodic protection, heat exchanger waterbox sacrificial anode calculator, condenser tube sheet disc anode sizing, desalination brine intake aluminum zinc anode, CP-AD disc anode, AL4-012, ZEP Style B condenser zinc anode, MG14-009 trapezoid magnesium anode, ASTM B418, ASTM B843, DNV-RP-B401, ISO 15589">
+  <meta name="author" content="CathPro Foundry Engineering Desk (Jiaozuo Huayu Magnesium Co., Ltd.)">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://dongdongddd2.github.io/mining-heat-exchanger-desalination-cp-calculator/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mining Thickener, Heat Exchanger Waterbox &amp; Desalination Brine Sacrificial Anode Sizing Calculator">
+  <meta property="og:description" content="Size Mg AZ63B/M1C, ASTM B418 Zinc, and HYAL Al-Zn-In anodes for mining clarifiers/rakes, bimetallic Cu-Ni/Ti heat-exchanger waterboxes (McCoy disc resistance), SWRO desalination brine intakes, and slurry pipelines.">
+  <meta property="og:url" content="https://dongdongddd2.github.io/mining-heat-exchanger-desalination-cp-calculator/">
+  <meta property="og:site_name" content="CathPro Industrial Cathodic Protection">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mining Clarifier, Heat Exchanger Waterbox &amp; SWRO Desalination CP Calculator">
+  <meta name="twitter:description" content="4 industrial process presets, bimetallic tube-sheet galvanic solver, McCoy disc resistance R = 0.315*rho/sqrt(A), 3-alloy mining water chemistry screening, dual SVG schematics, and 36 CathPro SKUs.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Mining Clarifier/Thickener, Shell-and-Tube Heat Exchanger Waterbox & Desalination Brine Sacrificial Anode Sizing Calculator",
+        "applicationCategory": "EngineeringApplication",
+        "operatingSystem": "All (Browser-Native Zero-Dependency Web Application)",
+        "url": "https://dongdongddd2.github.io/mining-heat-exchanger-desalination-cp-calculator/",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Mining concentrator thickener & clarifier tank shell, cone floor, center column, and slurry-abraded rotating rake arm CP solver comparing ASTM B843 Mg, ASTM B418 Zn, and HYAL Al-Zn-In across TDS, chloride, pH, and resistivity",
+          "Shell-and-tube heat exchanger channel and steam condenser waterbox bimetallic galvanic solver for Cu-Ni 90-10, Naval Brass, Titanium, and Super Duplex tube sheets using McCoy circular disc resistance R = 0.315 * rho / sqrt(A_disc)",
+          "SWRO seawater desalination intake screen, hypersaline brine blowdown sump (35,000-68,000 ppm, 25-45 deg C), and pump column anode sizing with thermal capacity derating",
+          "Mining slurry and process water buried steel pipeline ASTM B843 prepackaged magnesium and ASTM B418 Type II diamond zinc ribbon Dwight groundbed sizing"
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "CathPro (Jiaozuo Huayu Magnesium Co., Ltd.)",
+          "url": "https://www.cathprocp.com",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+86-159-7878-1890",
+            "email": "sales@cathprocp.com",
+            "contactType": "Foundry Engineering & Export MTO Desk"
+          }
+        }
+      },
+      {
+        "@type": "Dataset",
+        "name": "CathPro Industrial Mining, Heat Exchanger Disc & SWRO Desalination Sacrificial Anode Specification Dataset",
+        "description": "Machine-readable engineering specifications for 36 verified CathPro circular disc heat-exchanger anodes (CP-AD, AL4-012, ZEP Style A/B/C, ZBP, ZBS), flush structural anodes (CP-AF, CP-AS), trapezoid mining anodes (MG14-009, HY-MG-S22-01), prepackaged pipeline magnesium anodes, and extruded diamond zinc ribbon coils.",
+        "url": "https://dongdongddd2.github.io/mining-heat-exchanger-desalination-cp-calculator/industrial_mining_hx_skus.json",
+        "distribution": {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "./industrial_mining_hx_skus.json"
+        },
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "creator": {
+          "@type": "Organization",
+          "name": "CathPro (Jiaozuo Huayu Magnesium Co., Ltd.)",
+          "url": "https://www.cathprocp.com"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do you choose between magnesium, zinc, and aluminum sacrificial anodes for mining thickeners and clarifiers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alloy selection in mining concentrator thickeners and clarifiers is governed by process water resistivity, chloride concentration, temperature, and slurry pH. ASTM B843 trapezoid magnesium anodes (such as MG14-009 or HY-MG-S22-01, 0.70 V driving potential) are preferred in fresh-to-brackish process water (120 to 1,200 ohm-cm, chlorides below 2,500 ppm) and lime-dosed alkaline flotation circuits (pH 8.5 to 11.0) where aluminum suffers amphoteric alkaline attack. ASTM B418 zinc anodes (ZHS-23, ZHS-42, ZN23-001) suit conductive brackish process water (<= 250 ohm-cm) at temperatures <= 50 deg C. HYAL Al-Zn-In flush anodes (CP-AF-21, CP-AF-18) require sufficient chloride activation (>= 3,000 ppm Cl-) and pH 5.5 to 9.0, making them ideal for seawater-fed or hypersaline borewater mines."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does bimetallic galvanic tube-sheet current dominate heat exchanger waterbox sacrificial anode sizing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In a shell-and-tube heat exchanger or surface condenser cooled by seawater or brackish water, the uncoated Naval Brass, 90-10 Cu-Ni, or Titanium tube sheet and the first 2 to 3 internal diameters of every tube inlet act as a large noble cathode coupled directly to the carbon-steel or cast-iron waterbox. Noble tube sheets draw 350 to 650 mA/m2 of galvanic current density, frequently accounting for 75% to 90% of total waterbox current demand even when the steel channel wall is epoxy-lined. Bolt-on circular disc anodes (CP-AD-11, CP-AD-9, AL4-012, ZEP Style B) are verified with McCoy's disc resistance formula R = 0.315 * rho / sqrt(A_disc) and distributed symmetrically across every pass compartment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the exact certification scope of DNV Type Approval Certificate TAS0000505?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DNV Type Approval Certificate TAS0000505 (valid 2025-09-19 to 2030-09-18) covers the CathPro HYAL Al-Zn-In sacrificial-anode alloy material only; finished-anode geometry and industrial equipment installation are assessed separately."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-canvas: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --navy-950: #09101d;
+      --navy-900: #0f172a;
+      --navy-800: #1e293b;
+      --navy-700: #334155;
+      --slate-600: #475569;
+      --slate-500: #64748b;
+      --border-strong: #94a3b8;
+      --border-base: #cbd5e1;
+      --border-light: #e2e8f0;
+      --teal-600: #0284c7;
+      --teal-700: #0369a1;
+      --teal-50: #f0f9ff;
+      --teal-100: #e0f2fe;
+      --emerald-700: #15803d;
+      --emerald-800: #166534;
+      --emerald-50: #f0fdf4;
+      --emerald-200: #bbf7d0;
+      --amber-800: #92400e;
+      --amber-700: #b45309;
+      --amber-50: #fffbeb;
+      --amber-200: #fde68a;
+      --red-700: #b91c1c;
+      --red-50: #fef2f2;
+      --red-200: #fecaca;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      --radius-sm: 6px;
+      --radius-md: 8px;
+      --radius-lg: 10px;
+      --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --target-min: 48px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--bg-canvas);
+      color: var(--navy-900);
+      line-height: 1.55;
+      overflow-x: clip;
+      overflow-wrap: break-word;
+    }
+
+    h1, h2, h3, h4 {
+      margin-block: 0 0.5rem;
+      line-height: 1.25;
+      color: var(--navy-900);
+      text-wrap: balance;
+    }
+
+    p, li {
+      text-wrap: pretty;
+    }
+
+    :where(a, code, .wrap-anywhere) {
+      overflow-wrap: anywhere;
+    }
+
+    img, svg {
+      width: 100%;
+      max-inline-size: 100%;
+      block-size: auto;
+      display: block;
+    }
+
+    .mono, .num {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .visually-hidden {
+      position: absolute;
+      clip-path: inset(50%);
+      overflow: hidden;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      padding: 0;
+      border: 0;
+      white-space: nowrap;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--teal-600);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1380px;
+      margin-inline: auto;
+      padding-inline: clamp(0.75rem, 2.2vw, 1.6rem);
+    }
+
+    /* Site Header */
+    .site-header {
+      background-color: var(--navy-900);
+      color: #f8fafc;
+      border-block-end: 2px solid var(--teal-600);
+      padding-top: env(safe-area-inset-top, 0px);
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.55rem 1rem;
+      padding-block: 0.65rem;
+    }
+
+    .brand-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      min-inline-size: 0;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 1.04rem;
+      min-block-size: var(--target-min);
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 6px;
+      background: var(--teal-600);
+      color: #ffffff;
+      font-family: var(--font-mono);
+      font-weight: 800;
+      font-size: 0.84rem;
+      flex-shrink: 0;
+    }
+
+    .std-pill {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      padding: 0.18rem 0.48rem;
+      border-radius: 4px;
+      background: var(--navy-800);
+      color: #7dd3fc;
+      border: 1px solid #334155;
+    }
+
+    .header-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.35rem;
+      min-inline-size: 0;
+    }
+
+    .header-nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 0.83rem;
+      font-weight: 500;
+      padding: 0.42rem 0.58rem;
+      border-radius: var(--radius-sm);
+      min-block-size: var(--target-min);
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .header-nav a:hover {
+      color: #ffffff;
+      background: var(--navy-800);
+    }
+
+    .header-nav .wa-top-btn {
+      background: var(--emerald-700);
+      color: #ffffff;
+      font-weight: 600;
+      padding-inline: 0.75rem;
+    }
+
+    .header-nav .wa-top-btn:hover {
+      background: var(--emerald-800);
+    }
+
+    /* Hero Band */
+    .hero-band {
+      background: linear-gradient(180deg, #0f172a 0%, #172554 100%);
+      color: #f8fafc;
+      padding-block: 1.25rem 1.15rem;
+      border-block-end: 1px solid var(--border-base);
+    }
+
+    .hero-band h1 {
+      color: #ffffff;
+      font-size: clamp(1.22rem, 2.4vw, 1.82rem);
+      font-weight: 700;
+      margin-block-end: 0.45rem;
+    }
+
+    .hero-subtitle {
+      margin: 0 0 0.85rem;
+      color: #cbd5e1;
+      font-size: 0.92rem;
+      max-width: 96ch;
+    }
+
+    .notice-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.55rem;
+    }
+
+    @media (min-width: 900px) {
+      .notice-grid {
+        grid-template-columns: 1.35fr 1fr;
+      }
+    }
+
+    .scope-notice {
+      background: rgba(15, 23, 42, 0.84);
+      border: 1px solid #38bdf8;
+      border-inline-start: 4px solid #38bdf8;
+      border-radius: var(--radius-sm);
+      padding: 0.6rem 0.8rem;
+      font-size: 0.8rem;
+      color: #e2e8f0;
+      line-height: 1.45;
+      min-inline-size: 0;
+    }
+
+    .scope-notice.amber-notice {
+      border-color: #fbbf24;
+      border-inline-start-color: #fbbf24;
+    }
+
+    .scope-notice a {
+      color: #7dd3fc;
+      font-weight: 600;
+    }
+
+    /* Preset Bar */
+    .preset-section {
+      padding-block: 0.9rem 0.25rem;
+    }
+
+    .preset-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--slate-600);
+      margin-block-end: 0.45rem;
+      display: block;
+    }
+
+    .preset-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+      gap: 0.5rem;
+    }
+
+    .preset-btn {
+      appearance: none;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-base);
+      border-radius: var(--radius-md);
+      padding: 0.6rem 0.75rem;
+      min-block-size: var(--target-min);
+      text-align: left;
+      cursor: pointer;
+      color: var(--navy-900);
+      font-family: inherit;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 0.18rem;
+      box-shadow: var(--shadow-card);
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+      min-inline-size: 0;
+    }
+
+    .preset-btn:hover {
+      border-color: var(--teal-600);
+      background: var(--teal-50);
+    }
+
+    .preset-btn[aria-pressed="true"] {
+      border: 2px solid var(--teal-600);
+      background: var(--teal-50);
+    }
+
+    .preset-btn strong {
+      font-size: 0.85rem;
+      color: var(--navy-900);
+      display: block;
+    }
+
+    .preset-btn span {
+      font-size: 0.73rem;
+      color: var(--slate-600);
+      font-family: var(--font-mono);
+    }
+
+    /* Two-column workbench */
+    .workbench {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.15rem;
+      padding-block: 0.85rem 1.8rem;
+      align-items: start;
+    }
+
+    .workbench > * {
+      min-inline-size: 0;
+      max-inline-size: 100%;
+    }
+
+    @media (min-width: 1040px) {
+      .workbench {
+        grid-template-columns: minmax(0, 4.5fr) minmax(0, 7.5fr);
+      }
+    }
+
+    .panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-base);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      padding: clamp(0.8rem, 2vw, 1.25rem);
+      min-inline-size: 0;
+    }
+
+    .panel + .panel {
+      margin-block-start: 1.1rem;
+    }
+
+    .panel-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.45rem;
+      border-block-end: 1px solid var(--border-light);
+      padding-block-end: 0.6rem;
+      margin-block-end: 0.9rem;
+    }
+
+    .panel-header h2 {
+      font-size: 1.05rem;
+      margin: 0;
+    }
+
+    .panel-tag {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--teal-700);
+      background: var(--teal-50);
+      border: 1px solid #bae6fd;
+      padding: 0.15rem 0.48rem;
+      border-radius: 4px;
+    }
+
+    /* Form Controls */
+    form {
+      margin: 0;
+    }
+
+    fieldset {
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 0.75rem;
+      margin: 0 0 0.85rem;
+      background: #fcfdff;
+      min-inline-size: 0;
+    }
+
+    fieldset[hidden] {
+      display: none !important;
+    }
+
+    legend {
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--navy-800);
+      padding-inline: 0.35rem;
+    }
+
+    .field-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.68rem;
+    }
+
+    @media (min-width: 520px) {
+      .field-grid.cols-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .field-grid.cols-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.22rem;
+      min-inline-size: 0;
+    }
+
+    .field label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--navy-800);
+      line-height: 1.3;
+    }
+
+    .field .hint {
+      font-size: 0.72rem;
+      color: var(--slate-600);
+      line-height: 1.35;
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      font: inherit;
+      font-size: max(1rem, 16px);
+      color: var(--navy-900);
+      background-color: #ffffff;
+      border: 1px solid #7c8ba1;
+      border-radius: var(--radius-sm);
+      padding: 0.55rem 0.65rem;
+      min-block-size: var(--target-min);
+      min-inline-size: 0;
+    }
+
+    .field input:user-invalid,
+    .field input[aria-invalid="true"] {
+      border-color: var(--red-700);
+      background-color: var(--red-50);
+    }
+
+    .helper-btn {
+      appearance: none;
+      border: 1px solid var(--teal-600);
+      background: var(--teal-50);
+      color: var(--teal-700);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      padding: 0.45rem 0.7rem;
+      min-block-size: 44px;
+      cursor: pointer;
+      text-align: center;
+      width: 100%;
+      margin-block-start: 0.35rem;
+    }
+
+    .helper-btn:hover {
+      background: var(--teal-100);
+    }
+
+    /* KPI Summary Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 165px), 1fr));
+      gap: 0.65rem;
+      margin-block-end: 1rem;
+    }
+
+    .kpi-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-base);
+      border-radius: var(--radius-md);
+      padding: 0.7rem 0.8rem;
+      min-inline-size: 0;
+    }
+
+    .kpi-card.highlight {
+      background: var(--teal-50);
+      border-color: var(--teal-600);
+    }
+
+    .kpi-card.cta-green {
+      background: var(--emerald-50);
+      border-color: var(--emerald-700);
+    }
+
+    .kpi-label {
+      font-size: 0.73rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--slate-600);
+      display: block;
+      margin-block-end: 0.2rem;
+    }
+
+    .kpi-value {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: clamp(1.04rem, 1.3vw, 1.18rem);
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1.22;
+      display: block;
+    }
+
+    .kpi-sub {
+      font-size: 0.73rem;
+      color: var(--slate-600);
+      margin-block-start: 0.2rem;
+      display: block;
+    }
+
+    /* Chemistry & Alloy Suitability Matrix */
+    .alloy-matrix {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 205px), 1fr));
+      gap: 0.65rem;
+      margin-block-end: 1rem;
+    }
+
+    .alloy-card {
+      border: 1px solid var(--border-base);
+      border-radius: var(--radius-md);
+      padding: 0.7rem 0.8rem;
+      background: #ffffff;
+      min-inline-size: 0;
+    }
+
+    .alloy-card.status-optimal {
+      border-color: var(--emerald-700);
+      background: #f8fef9;
+    }
+
+    .alloy-card.status-caution {
+      border-color: var(--amber-700);
+      background: var(--amber-50);
+    }
+
+    .alloy-card.status-avoid {
+      border-color: var(--red-700);
+      background: var(--red-50);
+    }
+
+    .alloy-badge {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.14rem 0.45rem;
+      border-radius: 4px;
+      margin-block-end: 0.35rem;
+    }
+
+    .status-optimal .alloy-badge {
+      background: var(--emerald-200);
+      color: var(--emerald-800);
+    }
+
+    .status-caution .alloy-badge {
+      background: var(--amber-200);
+      color: var(--amber-800);
+    }
+
+    .status-avoid .alloy-badge {
+      background: var(--red-200);
+      color: var(--red-700);
+    }
+
+    .alloy-card h3 {
+      font-size: 0.88rem;
+      margin: 0 0 0.25rem;
+    }
+
+    .alloy-card p {
+      font-size: 0.76rem;
+      color: var(--navy-800);
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    /* Accessible Tabbed Dual SVG Schematic */
+    .schem-tabs {
+      display: flex;
+      overflow-x: auto;
+      gap: 0.25rem;
+      border-block-end: 1px solid var(--border-base);
+      margin-block-end: 0.8rem;
+      scrollbar-width: thin;
+    }
+
+    .schem-tab {
+      appearance: none;
+      position: relative;
+      flex: none;
+      background: transparent;
+      border: 0;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--slate-600);
+      padding: 0.6rem 0.8rem;
+      min-block-size: var(--target-min);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .schem-tab:hover {
+      color: var(--navy-900);
+      background: var(--bg-subtle);
+    }
+
+    .schem-tab[aria-selected="true"] {
+      color: var(--teal-700);
+    }
+
+    .schem-tab[aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      border-block-end: 3px solid var(--teal-600);
+    }
+
+    .schem-panel-inner {
+      background: #0b1324;
+      border: 1px solid #1e293b;
+      border-radius: var(--radius-md);
+      padding: 0.65rem;
+      color: #e2e8f0;
+    }
+
+    .schem-caption {
+      font-size: 0.77rem;
+      color: #cbd5e1;
+      margin: 0.5rem 0 0;
+      line-height: 1.42;
+    }
+
+    /* Responsive Table with Container Query Stacked Fallback */
+    .table-wrapper {
+      overflow-x: auto;
+      max-inline-size: 100%;
+      container-type: inline-size;
+      border: 1px solid var(--border-base);
+      border-radius: var(--radius-md);
+      background: #ffffff;
+    }
+
+    table.sku-table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      font-size: 0.81rem;
+      --label-2: "Alloy & Standard";
+      --label-3: "Dimensions (mm)";
+      --label-4: "Unit Gross (kg)";
+      --label-5: "Nominal Cap. (kAh)";
+      --label-6: "End-Life I_af (A)";
+      --label-7: "Required Qty";
+      --label-8: "Shipment Gross (kg)";
+      --label-9: "Plywood Crates";
+      --label-10: "Action";
+    }
+
+    .sku-table caption {
+      text-align: left;
+      padding: 0.65rem 0.8rem;
+      font-weight: 700;
+      font-size: 0.85rem;
+      background: var(--bg-subtle);
+      border-block-end: 1px solid var(--border-base);
+      color: var(--navy-900);
+    }
+
+    .sku-table thead th {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 2;
+      background: var(--navy-900);
+      color: #f8fafc;
+      text-align: left;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.5rem 0.4rem;
+      border-block-end: 1px solid var(--navy-700);
+      white-space: nowrap;
+    }
+
+    .sku-table tbody th,
+    .sku-table tbody td {
+      padding: 0.46rem 0.4rem;
+      border-block-end: 1px solid var(--border-light);
+      vertical-align: middle;
+      font-size: 0.76rem;
+    }
+
+    .sku-table tbody th {
+      position: sticky;
+      inset-inline-start: 0;
+      z-index: 1;
+      background: #ffffff;
+      text-align: left;
+      font-weight: 700;
+      color: var(--navy-900);
+      white-space: nowrap;
+    }
+
+    .sku-table tbody tr.is-selected th,
+    .sku-table tbody tr.is-selected td {
+      background: var(--teal-50);
+    }
+
+    .sku-table tbody tr:hover th,
+    .sku-table tbody tr:hover td {
+      background: #f8fafc;
+    }
+
+    .sku-table tbody tr.is-selected:hover th,
+    .sku-table tbody tr.is-selected:hover td {
+      background: var(--teal-100);
+    }
+
+    .select-sku-btn {
+      appearance: none;
+      border: 1px solid var(--teal-600);
+      background: #ffffff;
+      color: var(--teal-700);
+      font-family: inherit;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.38rem 0.6rem;
+      min-block-size: 40px;
+      border-radius: 4px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .select-sku-btn[aria-pressed="true"] {
+      background: var(--teal-600);
+      color: #ffffff;
+    }
+
+    .gov-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      padding: 0.1rem 0.36rem;
+      border-radius: 3px;
+      background: var(--bg-subtle);
+      color: var(--navy-800);
+      border: 1px solid var(--border-base);
+      margin-inline-start: 0.25rem;
+    }
+
+    @container (max-width: 680px) {
+      .sku-table,
+      .sku-table tbody,
+      .sku-table tr,
+      .sku-table th,
+      .sku-table td {
+        display: block;
+      }
+
+      .sku-table thead {
+        display: none;
+      }
+
+      .sku-table tbody tr {
+        margin: 0.65rem;
+        border: 1px solid var(--border-base);
+        border-radius: var(--radius-md);
+        overflow: hidden;
+      }
+
+      .sku-table tbody th {
+        position: static;
+        background: var(--bg-subtle);
+        border-block-end: 1px solid var(--border-base);
+        white-space: normal;
+      }
+
+      .sku-table tbody td {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 0.65rem;
+        text-align: right;
+      }
+
+      .sku-table tbody td::before {
+        font-weight: 600;
+        color: var(--slate-600);
+        text-align: left;
+        flex-shrink: 0;
+      }
+
+      .sku-table tbody td:nth-child(2)::before { content: var(--label-2); }
+      .sku-table tbody td:nth-child(3)::before { content: var(--label-3); }
+      .sku-table tbody td:nth-child(4)::before { content: var(--label-4); }
+      .sku-table tbody td:nth-child(5)::before { content: var(--label-5); }
+      .sku-table tbody td:nth-child(6)::before { content: var(--label-6); }
+      .sku-table tbody td:nth-child(7)::before { content: var(--label-7); }
+      .sku-table tbody td:nth-child(8)::before { content: var(--label-8); }
+      .sku-table tbody td:nth-child(9)::before { content: var(--label-9); }
+      .sku-table tbody td:nth-child(10)::before { content: var(--label-10); }
+    }
+
+    /* High-Conversion Action Panel */
+    .cta-panel {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #f8fafc;
+      border-radius: var(--radius-lg);
+      padding: clamp(0.95rem, 2.2vw, 1.35rem);
+      border: 1px solid #334155;
+      margin-block-start: 1.1rem;
+    }
+
+    .cta-panel h2 {
+      color: #ffffff;
+      font-size: 1.08rem;
+      margin-block-end: 0.35rem;
+    }
+
+    .cta-summary-line {
+      font-family: var(--font-mono);
+      font-size: 0.81rem;
+      color: #bae6fd;
+      background: rgba(2, 132, 199, 0.16);
+      border: 1px solid rgba(56, 189, 248, 0.38);
+      border-radius: var(--radius-sm);
+      padding: 0.55rem 0.75rem;
+      margin-block: 0.55rem 0.9rem;
+    }
+
+    .cta-btn-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 215px), 1fr));
+      gap: 0.6rem;
+      margin-block-end: 0.95rem;
+    }
+
+    .btn-action {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      padding: 0.65rem 0.9rem;
+      min-block-size: var(--target-min);
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      border: 1px solid transparent;
+      text-align: center;
+    }
+
+    .btn-wa {
+      background: #15803d;
+      color: #ffffff;
+      border-color: #22c55e;
+    }
+
+    .btn-wa:hover {
+      background: #166534;
+    }
+
+    .btn-mail {
+      background: var(--teal-600);
+      color: #ffffff;
+      border-color: #38bdf8;
+    }
+
+    .btn-mail:hover {
+      background: var(--teal-700);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.08);
+      color: #f8fafc;
+      border-color: #64748b;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .official-links-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+      gap: 0.5rem;
+      border-block-start: 1px solid #334155;
+      padding-block-start: 0.8rem;
+    }
+
+    .official-link-card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.12rem;
+      padding: 0.5rem 0.65rem;
+      border-radius: var(--radius-sm);
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid #334155;
+      color: #e2e8f0;
+      text-decoration: none;
+      font-size: 0.78rem;
+      min-block-size: var(--target-min);
+      justify-content: center;
+    }
+
+    .official-link-card:hover {
+      border-color: #38bdf8;
+      color: #ffffff;
+    }
+
+    .official-link-card strong {
+      color: #7dd3fc;
+      font-size: 0.8rem;
+    }
+
+    /* Engineering Methodology & Formula Section */
+    .method-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+      gap: 0.85rem;
+      margin-block-start: 0.5rem;
+    }
+
+    .formula-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-base);
+      border-radius: var(--radius-md);
+      padding: 0.75rem 0.85rem;
+      min-inline-size: 0;
+    }
+
+    .formula-box h3 {
+      font-size: 0.88rem;
+      margin-block-end: 0.35rem;
+    }
+
+    .formula-code {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.77rem;
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 4px;
+      padding: 0.45rem 0.55rem;
+      margin-block: 0.35rem;
+      color: var(--navy-900);
+      overflow-x: auto;
+      max-inline-size: 100%;
+    }
+
+    .formula-box p {
+      font-size: 0.77rem;
+      color: var(--slate-600);
+      margin: 0.3rem 0 0;
+    }
+
+    .site-footer {
+      background: var(--navy-950);
+      color: #cbd5e1;
+      padding-block: 1.4rem;
+      font-size: 0.79rem;
+      border-block-start: 1px solid var(--navy-800);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.85rem 1.5rem;
+    }
+
+    .site-footer a {
+      color: #7dd3fc;
+    }
+
+    /* Print / Save PDF Engineering Calculation Sheet */
+    @media print {
+      body {
+        background: #ffffff;
+        color: #000000;
+        font-size: 10.5pt;
+      }
+      .site-header,
+      .preset-section,
+      .cta-btn-grid,
+      .helper-btn,
+      .select-sku-btn {
+        display: none !important;
+      }
+      .hero-band {
+        background: #ffffff !important;
+        color: #000000 !important;
+        border-block-end: 2px solid #000000;
+        padding-block: 0.4rem;
+      }
+      .hero-band h1,
+      .hero-subtitle,
+      .scope-notice {
+        color: #000000 !important;
+        background: #ffffff !important;
+      }
+      .workbench {
+        display: block;
+      }
+      .panel,
+      .cta-panel {
+        box-shadow: none !important;
+        border: 1px solid #64748b !important;
+        background: #ffffff !important;
+        color: #000000 !important;
+        break-inside: avoid;
+        margin-block-end: 0.75rem;
+      }
+      .cta-panel h2,
+      .cta-summary-line,
+      .official-link-card,
+      .official-link-card strong {
+        color: #000000 !important;
+        background: #ffffff !important;
+      }
+      .schem-panel-inner {
+        background: #0f172a !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <a class="brand-badge" href="https://www.cathprocp.com" target="_blank" rel="noopener">
+          <span class="brand-mark" aria-hidden="true">CP</span>
+          <span>CathPro Industrial CP</span>
+        </a>
+        <span class="std-pill">ISO 15589 / DNV-RP-B401</span>
+        <span class="std-pill">ASTM B418 / ASTM B843</span>
+      </div>
+      <nav class="header-nav" aria-label="CathPro Official Specifications">
+        <a href="https://www.cathprocp.com/aluminum-anode-specifications.html" target="_blank" rel="noopener">Al Specs</a>
+        <a href="https://www.cathprocp.com/models/al4-012-disc-heat-exchanger-aluminum-anode.html" target="_blank" rel="noopener">AL4-012 Disc</a>
+        <a href="https://www.cathprocp.com/zinc-anode-specifications.html" target="_blank" rel="noopener">Zn Specs</a>
+        <a href="https://www.cathprocp.com/magnesium-anode-specifications.html" target="_blank" rel="noopener">Mg Specs</a>
+        <a class="wa-top-btn" id="top-wa-link" href="https://wa.me/8615978781890" target="_blank" rel="noopener">WhatsApp MTO Desk</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-band">
+    <div class="container">
+      <h1>Mining Clarifier/Thickener, Shell-&amp;-Tube Heat Exchanger Waterbox &amp; Desalination Brine Sacrificial Anode Sizing Calculator</h1>
+      <p class="hero-subtitle">
+        Authoritative industrial cathodic protection sizing solver for mineral concentrator thickeners &amp; slurry-scoured rake arms, bimetallic Cu-Ni / Naval Brass / Titanium heat-exchanger channel waterboxes (McCoy disc resistance), SWRO desalination brine intakes, and buried mining slurry pipelines.
+      </p>
+      <div class="notice-grid">
+        <div class="scope-notice">
+          <strong>DNV TAS0000505 Alloy Material Scope:</strong> DNV Type Approval Certificate <code class="mono">TAS0000505</code> (valid 2025-09-19 to 2030-09-18, <a href="https://approvalfinder.dnv.com/api/approval/document?id=TAS0000505" target="_blank" rel="noopener">verify on DNV Approval Finder</a>) covers the <strong>CathPro HYAL Al-Zn-In sacrificial-anode alloy material only</strong>; finished-anode geometry and plant equipment installation are assessed separately.
+        </div>
+        <div class="scope-notice amber-notice">
+          <strong>Public Gross Weight &amp; US Magnesium Incoterms:</strong> All schedules report finished <strong>Unit Assembly Gross Weight (kg)</strong>, <strong>Nominal Unit Capacity (kAh)</strong>, and <strong>Fumigation-Free Plywood Crates (&lt;= 1,500 kg gross/crate)</strong>. US magnesium shipments are supplied strictly on <strong>FOB Qingdao</strong> or <strong>EXW Jiaozuo</strong> terms only (US AD/CVD duties for importer's account).
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="preset-section" aria-labelledby="preset-heading">
+      <span id="preset-heading" class="preset-label">Select High-Value Industrial Process Preset (or Customize Any Parameter Below)</span>
+      <div class="preset-grid">
+        <button type="button" class="preset-btn" data-preset="mining_thickener" aria-pressed="true">
+          <strong>1. Mining Clarifier / Thickener &amp; Rake Arms</strong>
+          <span>Ø28m Tank + Rake Truss | TDS 3,200 ppm | Mg vs Zn vs Al</span>
+        </button>
+        <button type="button" class="preset-btn" data-preset="heat_exchanger" aria-pressed="false">
+          <strong>2. Shell-&amp;-Tube HX Channel / Waterbox</strong>
+          <span>Cu-Ni/Ti Tube Sheet (350–650 mA/m²) | McCoy Disc Anodes</span>
+        </button>
+        <button type="button" class="preset-btn" data-preset="swro_desalination" aria-pressed="false">
+          <strong>3. SWRO Desalination Brine Sump &amp; Intake</strong>
+          <span>58,000 ppm Brine | 35 °C | Coupled Duplex + HYAL Al-Zn-In</span>
+        </button>
+        <button type="button" class="preset-btn" data-preset="mining_pipeline" aria-pressed="false">
+          <strong>4. Mining Slurry &amp; Water Buried Pipeline</strong>
+          <span>DN600 × 6 km | 1,850 Ω·cm Soil | ASTM B843 Mg &amp; Zn Ribbon</span>
+        </button>
+      </div>
+    </section>
+
+    <div class="workbench">
+      <!-- LEFT COLUMN: PROCESS & ELECTROCHEMICAL INPUTS -->
+      <section class="panel" aria-labelledby="inputs-heading">
+        <div class="panel-header">
+          <h2 id="inputs-heading">Process Equipment &amp; Electrolyte Inputs</h2>
+          <span class="panel-tag" id="active-mode-badge">MODE 1: MINING THICKENER</span>
+        </div>
+
+        <form id="cp-calc-form" aria-labelledby="inputs-heading" novalidate>
+          <fieldset>
+            <legend>A. Equipment Process Mode &amp; Outage Life</legend>
+            <div class="field-grid cols-2">
+              <div class="field">
+                <label for="process_mode">Industrial Process Equipment</label>
+                <select id="process_mode" name="process_mode">
+                  <option value="mining_thickener" selected>Mining Thickener / Clarifier &amp; Rakes</option>
+                  <option value="heat_exchanger">Heat Exchanger Channel / Waterbox</option>
+                  <option value="swro_desalination">SWRO Desalination Brine Intake / Sump</option>
+                  <option value="mining_pipeline">Mining Slurry / Process Buried Pipeline</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="design_life_yr">Outage / Turnaround Life (years)</label>
+                <input type="number" id="design_life_yr" name="design_life_yr" min="0.5" max="40" step="0.5" value="5.0" required>
+                <span class="hint">Planned relining, turnaround, or groundbed life</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- MODE 1 FIELDSET: MINING THICKENER / CLARIFIER -->
+          <fieldset id="fs-mining-thickener">
+            <legend>B1. Thickener / Clarifier Tank &amp; Rotating Rake Geometry</legend>
+            <div class="field-grid cols-2">
+              <div class="field">
+                <label for="mt_tank_dia_m">Tank Inner Diameter (m)</label>
+                <input type="number" id="mt_tank_dia_m" name="mt_tank_dia_m" min="2" max="140" step="0.5" value="28.0">
+              </div>
+              <div class="field">
+                <label for="mt_wall_h_m">Wetted Sidewall Height (m)</label>
+                <input type="number" id="mt_wall_h_m" name="mt_wall_h_m" min="1" max="25" step="0.1" value="4.2">
+              </div>
+              <div class="field">
+                <label for="mt_rake_area_m2">Rake Arms &amp; Center Column (m²)</label>
+                <input type="number" id="mt_rake_area_m2" name="mt_rake_area_m2" min="5" max="4000" step="5" value="185">
+                <span class="hint">Submerged truss, scraper blades &amp; feedwell</span>
+              </div>
+              <div class="field">
+                <label for="mt_cone_factor">Sloped Cone Floor Factor</label>
+                <input type="number" id="mt_cone_factor" name="mt_cone_factor" min="1.00" max="1.35" step="0.01" value="1.03">
+              </div>
+              <div class="field">
+                <label for="mt_tank_cd">Static Tank Bare i_tank (mA/m²)</label>
+                <input type="number" id="mt_tank_cd" name="mt_tank_cd" min="15" max="150" step="1" value="40">
+              </div>
+              <div class="field">
+                <label for="mt_rake_cd">Abraded Rake Bare i_rake (mA/m²)</label>
+                <input type="number" id="mt_rake_cd" name="mt_rake_cd" min="25" max="200" step="1" value="65">
+                <span class="hint">35–85 mA/m² typical under slurry scouring</span>
+              </div>
+              <div class="field">
+                <label for="mt_fc_tank_final">Tank Coating Breakdown Final (%)</label>
+                <input type="number" id="mt_fc_tank_final" name="mt_fc_tank_final" min="2" max="100" step="1" value="26">
+                <span class="hint">100% = bare steel; mean taken as 55% of final</span>
+              </div>
+              <div class="field">
+                <label for="mt_fc_rake_final">Rake Abrasion Breakdown Final (%)</label>
+                <input type="number" id="mt_fc_rake_final" name="mt_fc_rake_final" min="5" max="100" step="1" value="75">
+                <span class="hint">High lower-blade mineral slurry wear</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- MODE 2 FIELDSET: SHELL & TUBE HEAT EXCHANGER WATERBOX -->
+          <fieldset id="fs-heat-exchanger" hidden>
+            <legend>B2. Heat Exchanger Channel / Condenser Waterbox Couple</legend>
+            <div class="field-grid cols-2">
+              <div class="field">
+                <label for="hx_tubesheet_mat">Tube-Sheet &amp; Tube Noble Material</label>
+                <select id="hx_tubesheet_mat" name="hx_tubesheet_mat">
+                  <option value="cuni" selected>90-10 / 70-30 Cu-Ni (480 mA/m²)</option>
+                  <option value="brass">Naval Brass / Al-Brass (430 mA/m²)</option>
+                  <option value="titanium">Titanium Gr.2 Tube Sheet (580 mA/m²)</option>
+                  <option value="duplex">Super Duplex / 6Mo SS (510 mA/m²)</option>
+                  <option value="custom">Custom Bimetallic Density</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="hx_galv_cd">Tube-Sheet i_galvanic (mA/m²)</label>
+                <input type="number" id="hx_galv_cd" name="hx_galv_cd" min="150" max="950" step="10" value="480">
+                <span class="hint">350–650 mA/m² galvanic couple demand</span>
+              </div>
+              <div class="field">
+                <label for="hx_dia_m">Channel Inner Diameter (m)</label>
+                <input type="number" id="hx_dia_m" name="hx_dia_m" min="0.30" max="5.50" step="0.05" value="1.65">
+              </div>
+              <div class="field">
+                <label for="hx_depth_m">Channel Cylinder Depth (m)</label>
+                <input type="number" id="hx_depth_m" name="hx_depth_m" min="0.20" max="3.50" step="0.05" value="0.85">
+              </div>
+              <div class="field">
+                <label for="hx_num_boxes">Waterboxes in Scope (qty)</label>
+                <input type="number" id="hx_num_boxes" name="hx_num_boxes" min="1" max="12" step="1" value="2">
+                <span class="hint">e.g. 2 (front inlet + rear return head)</span>
+              </div>
+              <div class="field">
+                <label for="hx_passes">Pass Compartments per Box</label>
+                <input type="number" id="hx_passes" name="hx_passes" min="1" max="6" step="1" value="2">
+                <span class="hint">Enforces symmetric discs per pass chamber</span>
+              </div>
+              <div class="field">
+                <label for="hx_tube_factor">Tube-Inlet Penetration Factor</label>
+                <input type="number" id="hx_tube_factor" name="hx_tube_factor" min="1.00" max="2.10" step="0.05" value="1.40">
+                <span class="hint">Includes ~2.5 × ID internal tube-end throw</span>
+              </div>
+              <div class="field">
+                <label for="hx_fc_box_final">Waterbox Shell Breakdown (%)</label>
+                <input type="number" id="hx_fc_box_final" name="hx_fc_box_final" min="2" max="100" step="1" value="22">
+                <span class="hint">Epoxy/rubber-lined steel or 100% bare CI</span>
+              </div>
+              <div class="field">
+                <label for="hx_box_cd">Bare Waterbox Steel i_box (mA/m²)</label>
+                <input type="number" id="hx_box_cd" name="hx_box_cd" min="50" max="250" step="5" value="110">
+              </div>
+              <div class="field">
+                <label for="hx_baffle_m2">Pass Partition Baffle Area / Box (m²)</label>
+                <input type="number" id="hx_baffle_m2" name="hx_baffle_m2" min="0" max="25" step="0.1" value="1.4">
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- MODE 3 FIELDSET: SWRO DESALINATION -->
+          <fieldset id="fs-swro-desalination" hidden>
+            <legend>B3. SWRO Intake Screen, Brine Sump &amp; Pump Column</legend>
+            <div class="field-grid cols-2">
+              <div class="field">
+                <label for="sw_intake_m2">Intake Screen &amp; Brine Sump (m²)</label>
+                <input type="number" id="sw_intake_m2" name="sw_intake_m2" min="10" max="10000" step="10" value="340">
+              </div>
+              <div class="field">
+                <label for="sw_column_m2">Pump Column &amp; Caisson Area (m²)</label>
+                <input type="number" id="sw_column_m2" name="sw_column_m2" min="0" max="3000" step="5" value="110">
+              </div>
+              <div class="field">
+                <label for="sw_duplex_m2">Coupled Duplex / SS316L Area (m²)</label>
+                <input type="number" id="sw_duplex_m2" name="sw_duplex_m2" min="0" max="1000" step="2" value="32">
+                <span class="hint">Bonded pump bowls, wedge screens &amp; valves</span>
+              </div>
+              <div class="field">
+                <label for="sw_brine_cd">Turbulent Brine Bare i_brine (mA/m²)</label>
+                <input type="number" id="sw_brine_cd" name="sw_brine_cd" min="70" max="260" step="5" value="135">
+              </div>
+              <div class="field">
+                <label for="sw_fc_final">Coating Breakdown Final (%)</label>
+                <input type="number" id="sw_fc_final" name="sw_fc_final" min="2" max="100" step="1" value="25">
+              </div>
+              <div class="field">
+                <label for="sw_duplex_cd">Duplex Galvanic Drain (mA/m²)</label>
+                <input type="number" id="sw_duplex_cd" name="sw_duplex_cd" min="80" max="450" step="10" value="220">
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- MODE 4 FIELDSET: MINING BURIED SLURRY PIPELINE -->
+          <fieldset id="fs-mining-pipeline" hidden>
+            <legend>B4. Buried Mining Slurry / Process Water Steel Pipeline</legend>
+            <div class="field-grid cols-2">
+              <div class="field">
+                <label for="mp_od_mm">Pipeline Outer Diameter (mm)</label>
+                <input type="number" id="mp_od_mm" name="mp_od_mm" min="60" max="2200" step="1" value="610">
+                <span class="hint">e.g. 610 mm (DN600 / 24-in trunkline)</span>
+              </div>
+              <div class="field">
+                <label for="mp_len_m">Buried Route Length (m)</label>
+                <input type="number" id="mp_len_m" name="mp_len_m" min="100" max="100000" step="100" value="6000">
+              </div>
+              <div class="field">
+                <label for="mp_fc_mean">Mean Coating Breakdown (%)</label>
+                <input type="number" id="mp_fc_mean" name="mp_fc_mean" min="0.2" max="60" step="0.2" value="1.8">
+              </div>
+              <div class="field">
+                <label for="mp_fc_final">End-of-Life Breakdown (%)</label>
+                <input type="number" id="mp_fc_final" name="mp_fc_final" min="0.5" max="80" step="0.2" value="4.2">
+              </div>
+              <div class="field">
+                <label for="mp_soil_cd">Bare Buried Steel i_soil (mA/m²)</label>
+                <input type="number" id="mp_soil_cd" name="mp_soil_cd" min="5" max="60" step="1" value="18">
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- SHARED ELECTROLYTE & WATER/SOIL CHEMISTRY -->
+          <fieldset>
+            <legend>C. Electrolyte / Soil Chemistry &amp; Preferred Anode Filter</legend>
+            <div class="field-grid cols-2">
+              <div class="field">
+                <label for="rho_ohm_cm">Electrolyte / Soil Resistivity ρ (Ω·cm)</label>
+                <input type="number" id="rho_ohm_cm" name="rho_ohm_cm" min="10" max="25000" step="5" value="180" required>
+                <span class="hint">Seawater ~20–30; Mining water 30–1,200; Soil 300–10,000</span>
+              </div>
+              <div class="field">
+                <label for="tds_ppm">Process Water / Brine TDS (ppm)</label>
+                <input type="number" id="tds_ppm" name="tds_ppm" min="100" max="85000" step="100" value="3200">
+                <button type="button" class="helper-btn" id="btn-est-rho">Estimate ρ from Water TDS &amp; Temp</button>
+              </div>
+              <div class="field">
+                <label for="chloride_ppm">Chloride [Cl⁻] Concentration (ppm)</label>
+                <input type="number" id="chloride_ppm" name="chloride_ppm" min="10" max="45000" step="50" value="850">
+                <span class="hint">Controls HYAL Al-Zn-In oxide depassivation</span>
+              </div>
+              <div class="field">
+                <label for="ph_val">Electrolyte / Slurry pH</label>
+                <input type="number" id="ph_val" name="ph_val" min="3.0" max="12.5" step="0.1" value="8.4">
+                <span class="hint">Lime flotation thickeners often run pH 9.8–11.0</span>
+              </div>
+              <div class="field">
+                <label for="temp_c">Operating Temperature (°C)</label>
+                <input type="number" id="temp_c" name="temp_c" min="2" max="85" step="1" value="28">
+                <span class="hint">ASTM B418 Zn &lt;= 50 °C; HYAL derated &gt; 30 °C</span>
+              </div>
+              <div class="field">
+                <label for="alloy_filter">Catalog Alloy Filter</label>
+                <select id="alloy_filter" name="alloy_filter">
+                  <option value="ALL" selected>Compare All Compatible Alloys</option>
+                  <option value="AL">HYAL Al-Zn-In Only (Material: DNV TAS0000505)</option>
+                  <option value="ZN">ASTM B418 Zinc Only (Discs / Slabs / Ribbon)</option>
+                  <option value="MG">ASTM B843 Magnesium Only (AZ63B / M1C)</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+        </form>
+      </section>
+
+      <!-- RIGHT COLUMN: RESULTS, ALLOY CHEMISTRY SCREEN, DUAL SVG SCHEMATIC, SKU TABLE & MTO CTA -->
+      <div>
+        <section class="panel" aria-labelledby="results-heading">
+          <div class="panel-header">
+            <h2 id="results-heading">Governing Cathodic Protection Sizing Output</h2>
+            <span class="panel-tag mono" id="governing-limit-pill">GOVERNING: END-OF-LIFE CURRENT</span>
+          </div>
+
+          <div class="kpi-grid" role="status" aria-live="polite">
+            <div class="kpi-card">
+              <span class="kpi-label">Mean / End-Life Current</span>
+              <span class="kpi-value" id="kpi-current">11.15 / 19.46 A</span>
+              <span class="kpi-sub" id="kpi-area-sub">Tank 1004 m² + Rake/Col 185 m²</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Required Charge Capacity</span>
+              <span class="kpi-value" id="kpi-charge">488.8 kAh</span>
+              <span class="kpi-sub" id="kpi-life-sub">Over 5.0 yr outage interval</span>
+            </div>
+            <div class="kpi-card highlight">
+              <span class="kpi-label">Selected Model &amp; Qty</span>
+              <span class="kpi-value" id="kpi-selected-qty">46 pcs · MG14-009</span>
+              <span class="kpi-sub" id="kpi-unit-spec">14.00 kg gross | 15.40 kAh</span>
+            </div>
+            <div class="kpi-card cta-green">
+              <span class="kpi-label">Total Shipment Gross</span>
+              <span class="kpi-value" id="kpi-total-gross">644.0 kg</span>
+              <span class="kpi-sub" id="kpi-crates">1 Fumigation-Free Plywood Crate (&lt;=1,500 kg)</span>
+            </div>
+          </div>
+
+          <!-- 3-ALLOY METALLURGICAL COMPATIBILITY GATE -->
+          <div class="alloy-matrix" id="alloy-matrix" aria-label="Alloy Electrochemical Suitability Screening">
+            <article class="alloy-card status-optimal" id="card-mg">
+              <span class="alloy-badge" id="badge-mg">RECOMMENDED</span>
+              <h3>ASTM B843 Magnesium (AZ63B / M1C)</h3>
+              <p id="desc-mg">0.70–0.85 V driving voltage overcomes 180 Ω·cm water resistivity and stays active in alkaline lime-dosed thickeners.</p>
+            </article>
+            <article class="alloy-card status-caution" id="card-zn">
+              <span class="alloy-badge" id="badge-zn">RESISTANCE-LIMITED</span>
+              <h3>ASTM B418 Zinc (Type I / Type II)</h3>
+              <p id="desc-zn">Stable below 50 °C, but 0.25 V driving voltage yields lower per-anode output above 150 Ω·cm.</p>
+            </article>
+            <article class="alloy-card status-caution" id="card-al">
+              <span class="alloy-badge" id="badge-al">LOW-CHLORIDE CAUTION</span>
+              <h3>HYAL Al-Zn-In (Alloy: DNV TAS0000505)</h3>
+              <p id="desc-al">Requires &gt;= 3,000 ppm Cl⁻ and pH 5.5–9.0 for reliable oxide depassivation; optimal for seawater HX &amp; SWRO brine.</p>
+            </article>
+          </div>
+
+          <!-- DUAL INLINE SVG ENGINEERING SCHEMATIC -->
+          <div class="schem-tabs" role="tablist" aria-label="Dual Industrial Engineering Schematics">
+            <button type="button" role="tab" class="schem-tab" id="tab-schem-mining" aria-selected="true" data-target="panel-schem-mining">
+              Schematic A: Mining Thickener &amp; Rake Layout
+            </button>
+            <button type="button" role="tab" class="schem-tab" id="tab-schem-hx" aria-selected="false" data-target="panel-schem-hx">
+              Schematic B: Heat Exchanger Waterbox &amp; Disc Anodes
+            </button>
+          </div>
+
+          <div role="tabpanel" id="panel-schem-mining" aria-labelledby="tab-schem-mining">
+            <div class="schem-panel-inner">
+              <svg viewBox="0 0 820 365" width="820" height="365" role="img" aria-labelledby="svg-mining-title">
+                <title id="svg-mining-title">Mining Clarifier and Thickener Tank Center Column and Rotating Rake Arm Sacrificial Anode Layout</title>
+                <defs>
+                  <linearGradient id="slurryGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#0e3a5c" stop-opacity="0.72"/>
+                    <stop offset="58%" stop-color="#134e4a" stop-opacity="0.80"/>
+                    <stop offset="100%" stop-color="#422006" stop-opacity="0.92"/>
+                  </linearGradient>
+                </defs>
+                <!-- Blueprint Background Grid -->
+                <rect x="0" y="0" width="820" height="365" fill="#0b1324"/>
+                <g stroke="#1e293b" stroke-width="1">
+                  <line x1="0" y1="70" x2="820" y2="70"/>
+                  <line x1="0" y1="140" x2="820" y2="140"/>
+                  <line x1="0" y1="210" x2="820" y2="210"/>
+                  <line x1="0" y1="280" x2="820" y2="280"/>
+                  <line x1="160" y1="0" x2="160" y2="365"/>
+                  <line x1="410" y1="0" x2="410" y2="365" stroke-dasharray="5,5"/>
+                  <line x1="660" y1="0" x2="660" y2="365"/>
+                </g>
+
+                <!-- Top Access Bridge & Drive Head -->
+                <rect x="75" y="42" width="670" height="14" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+                <rect x="372" y="18" width="76" height="26" rx="3" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+                <text x="410" y="35" fill="#e2e8f0" font-family="monospace" font-size="11" text-anchor="middle">RAKE DRIVE</text>
+
+                <!-- Wetted Process Water & High-Solids Underflow Slurry Cone -->
+                <polygon points="95,92 725,92 725,235 442,302 378,302 95,235" fill="url(#slurryGrad)"/>
+                <line x1="95" y1="92" x2="725" y2="92" stroke="#38bdf8" stroke-width="2" stroke-dasharray="7,4"/>
+
+                <!-- Tank Steel Shell & Sloped Cone Floor -->
+                <polyline points="80,75 95,75 95,235 378,302 378,325 442,325 442,302 725,235 725,75 740,75" fill="none" stroke="#cbd5e1" stroke-width="3.5"/>
+
+                <!-- Feedwell & Center Torque Column -->
+                <rect x="348" y="80" width="124" height="58" fill="#1e293b" fill-opacity="0.88" stroke="#94a3b8" stroke-width="2"/>
+                <text x="410" y="113" fill="#bae6fd" font-family="monospace" font-size="11" text-anchor="middle">FEEDWELL</text>
+                <rect x="394" y="56" width="32" height="248" fill="#475569" stroke="#e2e8f0" stroke-width="2"/>
+
+                <!-- Rotating Truss Rake Arms & Scraper Blades (35-85 mA/m2 Slurry Abrasion Zone) -->
+                <g stroke="#e2e8f0" stroke-width="2.4" fill="none">
+                  <polygon points="394,195 130,236 394,286"/>
+                  <line x1="215" y1="223" x2="215" y2="252"/>
+                  <line x1="305" y1="209" x2="305" y2="269"/>
+                  <polygon points="426,195 690,236 426,286"/>
+                  <line x1="605" y1="223" x2="605" y2="252"/>
+                  <line x1="515" y1="209" x2="515" y2="269"/>
+                </g>
+                <!-- Scraper Blades along Cone Floor -->
+                <g stroke="#f59e0b" stroke-width="3">
+                  <line x1="158" y1="242" x2="172" y2="253"/>
+                  <line x1="238" y1="261" x2="252" y2="272"/>
+                  <line x1="318" y1="280" x2="332" y2="291"/>
+                  <line x1="662" y1="242" x2="648" y2="253"/>
+                  <line x1="582" y1="261" x2="568" y2="272"/>
+                  <line x1="502" y1="280" x2="488" y2="291"/>
+                </g>
+
+                <!-- Sacrificial Anodes Mounted on Sidewalls & Rake Truss / Center Column -->
+                <g fill="#22c55e" stroke="#ffffff" stroke-width="1.3">
+                  <!-- Left & Right Tank Perimeter Anodes -->
+                  <rect x="98" y="128" width="12" height="34" rx="2"/>
+                  <rect x="98" y="185" width="12" height="34" rx="2"/>
+                  <rect x="710" y="128" width="12" height="34" rx="2"/>
+                  <rect x="710" y="185" width="12" height="34" rx="2"/>
+                  <!-- Center Column & Rotating Rake Truss Anodes -->
+                  <rect x="382" y="150" width="10" height="30" rx="2"/>
+                  <rect x="428" y="150" width="10" height="30" rx="2"/>
+                  <rect x="242" y="226" width="28" height="10" rx="2" transform="rotate(11 256 231)"/>
+                  <rect x="322" y="242" width="28" height="10" rx="2" transform="rotate(11 336 247)"/>
+                  <rect x="550" y="226" width="28" height="10" rx="2" transform="rotate(-11 564 231)"/>
+                  <rect x="470" y="242" width="28" height="10" rx="2" transform="rotate(-11 484 247)"/>
+                </g>
+
+                <!-- Live Dynamic Engineering Callouts -->
+                <rect x="118" y="102" width="212" height="54" rx="5" fill="#0f172a" fill-opacity="0.92" stroke="#38bdf8" stroke-width="1.2"/>
+                <text x="128" y="121" fill="#7dd3fc" font-family="monospace" font-size="11" font-weight="bold" id="svg-mt-dim">TANK: Ø28.0 m × 4.2 m</text>
+                <text x="128" y="138" fill="#e2e8f0" font-family="monospace" font-size="10.5" id="svg-mt-chem">TDS 3,200 ppm | ρ 180 Ω·cm | pH 8.4</text>
+                <text x="128" y="151" fill="#bbf7d0" font-family="monospace" font-size="10" id="svg-mt-sku">ANODE BANK: 50 pcs MG14-009</text>
+
+                <rect x="488" y="102" width="214" height="54" rx="5" fill="#0f172a" fill-opacity="0.92" stroke="#22c55e" stroke-width="1.2"/>
+                <text x="498" y="121" fill="#86efac" font-family="monospace" font-size="11" font-weight="bold" id="svg-mt-curr">DEMAND: 11.2 A mean / 19.5 A end</text>
+                <text x="498" y="138" fill="#fde68a" font-family="monospace" font-size="10.5" id="svg-mt-rake">RAKE ZONE: 65 mA/m² Slurry Scour</text>
+                <text x="498" y="151" fill="#e2e8f0" font-family="monospace" font-size="10" id="svg-mt-mass">SHIPMENT GROSS: 700.0 kg (1 Crate)</text>
+
+                <text x="410" y="349" fill="#94a3b8" font-family="monospace" font-size="10.5" text-anchor="middle">
+                  UNDERFLOW CONE &amp; ROTATING RAKE TRUSSES RECEIVE DEDICATED ANODE DISTRIBUTION FOR SLURRY ABRASION
+                </text>
+              </svg>
+              <p class="schem-caption">
+                <strong>Mining Thickener / Clarifier Elevation:</strong> Rotating rake arms and center torque columns operate in high-solids underflow slurry (<code class="mono">35–85 mA/m²</code> bare steel demand) and must be electrically continuous through the drive shaft / brush earthing path or fitted with dedicated truss-mounted sacrificial anodes alongside perimeter wall banks.
+              </p>
+            </div>
+          </div>
+
+          <div role="tabpanel" id="panel-schem-hx" aria-labelledby="tab-schem-hx" hidden>
+            <div class="schem-panel-inner">
+              <svg viewBox="0 0 820 365" width="820" height="365" role="img" aria-labelledby="svg-hx-title">
+                <title id="svg-hx-title">Shell-and-Tube Heat Exchanger Channel Waterbox and Cu-Ni or Titanium Tube-Sheet Circular Disc Anode Mounting Schematic</title>
+                <rect x="0" y="0" width="820" height="365" fill="#0b1324"/>
+                <g stroke="#1e293b" stroke-width="1">
+                  <line x1="0" y1="90" x2="820" y2="90"/>
+                  <line x1="0" y1="185" x2="820" y2="185" stroke-dasharray="5,5"/>
+                  <line x1="0" y1="280" x2="820" y2="280"/>
+                </g>
+
+                <!-- Waterbox Cooling Electrolyte Chamber -->
+                <path d="M 145 78 C 95 78, 95 292, 145 292 L 365 292 L 365 78 Z" fill="#0c4a6e" fill-opacity="0.78"/>
+
+                <!-- Dished Removable Channel End Cover & Steel Waterbox Cylinder -->
+                <path d="M 145 72 C 88 72, 88 298, 145 298" fill="none" stroke="#cbd5e1" stroke-width="5"/>
+                <rect x="145" y="72" width="220" height="8" fill="#94a3b8"/>
+                <rect x="145" y="290" width="220" height="8" fill="#94a3b8"/>
+                <!-- Inlet / Outlet Nozzles -->
+                <rect x="215" y="34" width="54" height="40" fill="#0c4a6e" stroke="#cbd5e1" stroke-width="3"/>
+                <text x="242" y="26" fill="#7dd3fc" font-family="monospace" font-size="10.5" text-anchor="middle">PASS 2 OUT</text>
+                <rect x="215" y="296" width="54" height="40" fill="#0c4a6e" stroke="#cbd5e1" stroke-width="3"/>
+                <text x="242" y="352" fill="#7dd3fc" font-family="monospace" font-size="10.5" text-anchor="middle">PASS 1 INLET</text>
+
+                <!-- Horizontal Pass Partition Baffle Plate -->
+                <rect x="114" y="181" width="251" height="8" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+                <text x="188" y="175" fill="#e2e8f0" font-family="monospace" font-size="9.5" text-anchor="middle">PASS PARTITION BAFFLE</text>
+
+                <!-- External Copper Bonding Jumper Across Gasketed Cover Flange -->
+                <path d="M 138 68 C 138 45, 165 45, 165 68" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+                <text x="148" y="42" fill="#fde68a" font-family="monospace" font-size="9.5" text-anchor="middle">FLANGE BOND STRAP</text>
+
+                <!-- Noble Cu-Ni / Naval Brass / Titanium Tube Sheet & Tubes -->
+                <rect x="365" y="64" width="24" height="242" fill="#d97706" stroke="#fde68a" stroke-width="2"/>
+                <!-- Shell Side & Tube Bundle (2-3 ID Galvanic Throwing Zone Highlighted) -->
+                <rect x="389" y="76" width="185" height="218" fill="#1e293b" stroke="#94a3b8" stroke-width="3"/>
+                <g stroke="#fbbf24" stroke-width="3.2">
+                  <line x1="389" y1="98" x2="435" y2="98"/>
+                  <line x1="389" y1="122" x2="435" y2="122"/>
+                  <line x1="389" y1="146" x2="435" y2="146"/>
+                  <line x1="389" y1="168" x2="435" y2="168"/>
+                  <line x1="389" y1="204" x2="435" y2="204"/>
+                  <line x1="389" y1="228" x2="435" y2="228"/>
+                  <line x1="389" y1="252" x2="435" y2="252"/>
+                  <line x1="389" y1="274" x2="435" y2="274"/>
+                </g>
+                <g stroke="#64748b" stroke-width="2">
+                  <line x1="435" y1="98" x2="565" y2="98"/>
+                  <line x1="435" y1="122" x2="565" y2="122"/>
+                  <line x1="435" y1="146" x2="565" y2="146"/>
+                  <line x1="435" y1="168" x2="565" y2="168"/>
+                  <line x1="435" y1="204" x2="565" y2="204"/>
+                  <line x1="435" y1="228" x2="565" y2="228"/>
+                  <line x1="435" y1="252" x2="565" y2="252"/>
+                  <line x1="435" y1="274" x2="565" y2="274"/>
+                </g>
+
+                <!-- Bolt-On Circular Disc Anodes (CP-AD / AL4-012 / ZEP Style B) Facing Tube Sheet -->
+                <g fill="#22c55e" stroke="#ffffff" stroke-width="1.5">
+                  <!-- Upper Pass Cover & Baffle Discs -->
+                  <rect x="122" y="112" width="18" height="44" rx="3"/>
+                  <rect x="268" y="162" width="44" height="17" rx="3"/>
+                  <!-- Lower Pass Cover & Baffle Discs -->
+                  <rect x="122" y="216" width="18" height="44" rx="3"/>
+                  <rect x="268" y="191" width="44" height="17" rx="3"/>
+                </g>
+                <!-- Ionic Current Lines from Discs to Noble Tube Sheet -->
+                <g stroke="#4ade80" stroke-width="1.3" stroke-dasharray="4,4" fill="none">
+                  <path d="M 140 134 Q 255 120, 363 125"/>
+                  <path d="M 312 170 Q 338 156, 363 152"/>
+                  <path d="M 140 238 Q 255 248, 363 242"/>
+                  <path d="M 312 200 Q 338 214, 363 218"/>
+                </g>
+
+                <!-- Right-Side Detail Callout: Circular Disc Bolt-On Detail + Live Solver Specs -->
+                <rect x="592" y="42" width="212" height="280" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="1.4"/>
+                <text x="698" y="64" fill="#7dd3fc" font-family="monospace" font-size="11" font-weight="bold" text-anchor="middle">DISC ANODE PLAN VIEW</text>
+                <circle cx="698" cy="126" r="44" fill="#22c55e" fill-opacity="0.28" stroke="#4ade80" stroke-width="2.5"/>
+                <circle cx="698" cy="126" r="11" fill="#0f172a" stroke="#e2e8f0" stroke-width="2"/>
+                <circle cx="698" cy="126" r="4.5" fill="#94a3b8"/>
+                <text x="698" y="186" fill="#fde68a" font-family="monospace" font-size="10" text-anchor="middle">McCoy: R = 0.315·ρ / √A_disc</text>
+
+                <text x="604" y="212" fill="#e2e8f0" font-family="monospace" font-size="10.5" id="svg-hx-couple">COUPLE: Cu-Ni 480 mA/m²</text>
+                <text x="604" y="232" fill="#86efac" font-family="monospace" font-size="10.5" id="svg-hx-galv">GALVANIC DRAIN: 2.87 A</text>
+                <text x="604" y="252" fill="#7dd3fc" font-family="monospace" font-size="10.5" id="svg-hx-sku">MODEL: CP-AD-11 (Ø300×60)</text>
+                <text x="604" y="272" fill="#ffffff" font-family="monospace" font-size="10.5" font-weight="bold" id="svg-hx-qty">TOTAL QTY: 8 pcs (2/pass)</text>
+                <text x="604" y="292" fill="#bbf7d0" font-family="monospace" font-size="10" id="svg-hx-mass">GROSS MASS: 92.0 kg (1 Crate)</text>
+                <text x="604" y="310" fill="#94a3b8" font-family="monospace" font-size="9.5" id="svg-hx-life">TURNAROUND: 3.0 yr Outage</text>
+              </svg>
+              <p class="schem-caption">
+                <strong>Shell-&amp;-Tube Waterbox Bimetallic Protection:</strong> Circular disc anodes (<code class="mono">CP-AD-11</code>, <code class="mono">CP-AD-9</code>, <code class="mono">AL4-012</code>, <code class="mono">ZEP Style B</code>) mount symmetrically on end covers and pass partition baffles with direct line-of-sight to the noble Cu-Ni / Brass / Titanium tube sheet and <code class="mono">2–3 × ID</code> tube inlets. Always install an external copper bonding strap across gasketed cover flanges.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- VERIFIED CATHPRO SKU COMPARISON & SIZING TABLE -->
+        <section class="panel" aria-labelledby="catalog-heading">
+          <div class="panel-header">
+            <h2 id="catalog-heading">Verified CathPro Sacrificial Anode Sizing &amp; Export Crate Schedule</h2>
+            <span class="panel-tag">SINGLE UNIT GROSS WEIGHT &amp; NOMINAL kAh</span>
+          </div>
+
+          <div tabindex="0" role="region" aria-labelledby="sku-table-caption" class="table-wrapper">
+            <table class="sku-table">
+              <caption id="sku-table-caption">
+                Matched CathPro SKUs for current process parameters (Fumigation-Free Plywood Crates &lt;= 1,500 kg gross/crate; click any row to lock into MTO quote)
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Anode Model</th>
+                  <th scope="col">Alloy &amp; Standard</th>
+                  <th scope="col">Dimensions (mm)</th>
+                  <th scope="col">Unit Gross (kg)</th>
+                  <th scope="col">Nominal Cap. (kAh)</th>
+                  <th scope="col">End-Life I_af (A)</th>
+                  <th scope="col">Required Qty</th>
+                  <th scope="col">Total Gross (kg)</th>
+                  <th scope="col">Plywood Crates</th>
+                  <th scope="col">Select MTO</th>
+                </tr>
+              </thead>
+              <tbody id="sku-tbody">
+                <!-- Populated synchronously by zero-dependency solver -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- HIGH-CONVERSION INDUSTRIAL MTO ACTION PANEL -->
+        <section class="cta-panel" aria-labelledby="cta-heading">
+          <h2 id="cta-heading">Direct Foundry Industrial MTO Quotation &amp; Engineering Submittal</h2>
+          <p style="margin:0;font-size:0.83rem;color:#cbd5e1;">
+            Send your calculated anode schedule directly to CathPro Foundry Engineering (<code class="mono">+86 159 7878 1890</code> / <code class="mono">sales@cathprocp.com</code>) for drawing confirmation, EN 10204 3.1 heat lot certification, and export packing schedule.
+          </p>
+          <div class="cta-summary-line" id="cta-live-summary">
+            Process: Mining Concentrator Thickener &amp; Rakes | Model: MG14-009 | Qty: 50 pcs | Total Shipment Gross: 700.0 kg (1 Fumigation-Free Plywood Crate &lt;= 1,500 kg) | Outage Life: 5.0 yr
+          </div>
+
+          <div class="cta-btn-grid">
+            <a class="btn-action btn-wa" id="btn-whatsapp-mto" href="https://wa.me/8615978781890" target="_blank" rel="noopener">
+              1-Click WhatsApp Industrial MTO Quote (+86 159 7878 1890)
+            </a>
+            <a class="btn-action btn-mail" id="btn-email-rfq" href="mailto:sales@cathprocp.com">
+              Email Engineering RFQ (sales@cathprocp.com)
+            </a>
+            <button type="button" class="btn-action btn-outline" id="btn-export-csv">
+              Download CSV BOM Schedule
+            </button>
+            <button type="button" class="btn-action btn-outline" id="btn-print-pdf">
+              Print / Save Engineering PDF Report
+            </button>
+          </div>
+
+          <div class="official-links-grid" aria-label="Verified Official CathPro Specification Pages">
+            <a class="official-link-card" href="https://www.cathprocp.com/aluminum-anode-specifications.html" target="_blank" rel="noopener">
+              <strong>HYAL Aluminum Anode Specs</strong>
+              <span>CP-AD Disc, CP-AF Flush &amp; CP-AS Series</span>
+            </a>
+            <a class="official-link-card" href="https://www.cathprocp.com/models/al4-012-disc-heat-exchanger-aluminum-anode.html" target="_blank" rel="noopener">
+              <strong>AL4-012 Circular Disc Anode</strong>
+              <span>Heat Exchanger &amp; Condenser Waterbox Model</span>
+            </a>
+            <a class="official-link-card" href="https://www.cathprocp.com/zinc-anode-specifications.html" target="_blank" rel="noopener">
+              <strong>ASTM B418 Zinc Anode Specs</strong>
+              <span>ZEP Style A/B/C, ZBP, ZBS &amp; ZHS Slabs</span>
+            </a>
+            <a class="official-link-card" href="https://www.cathprocp.com/magnesium-anode-specifications.html" target="_blank" rel="noopener">
+              <strong>ASTM B843 Magnesium Specs</strong>
+              <span>MG14-009, HY-MG-S22-01 &amp; Prepackaged Beds</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- GOVERNING STANDARDS & EQUATION TRANSPARENCY -->
+    <section class="panel" style="margin-block-end:1.8rem;" aria-labelledby="equations-heading">
+      <div class="panel-header">
+        <h2 id="equations-heading">Governing Electrochemical &amp; Resistance Equations (ISO 15589 / DNV-RP-B401 / ASTM B418 / ASTM B843)</h2>
+        <a class="panel-tag" href="./industrial_mining_hx_skus.json" style="text-decoration:none;">Open 36-SKU JSON Dataset</a>
+      </div>
+      <div class="method-grid">
+        <div class="formula-box">
+          <h3>1. Heat Exchanger Bimetallic Tube-Sheet &amp; McCoy Disc Solver</h3>
+          <code class="formula-code">I_HX(t) = A_ts,eff · i_galv + A_box · f_c(t) · i_box</code>
+          <code class="formula-code">R_disc,f = (0.315 · ρ) / √A_disc,f ;  I_a,f = ΔE / R_disc,f</code>
+          <p>
+            Accounts for <code class="mono">350–650 mA/m²</code> galvanic coupling on Naval Brass, 90-10 Cu-Ni, or Titanium tube sheets (including internal tube-end penetration) and sizes bolt-on disc anodes (<code class="mono">CP-AD</code>, <code class="mono">AL4-012</code>, <code class="mono">ZEP Style B</code>) symmetrically across every pass compartment.
+          </p>
+        </div>
+        <div class="formula-box">
+          <h3>2. Mining Clarifier / Thickener Slurry Abrasion &amp; Chemistry Gate</h3>
+          <code class="formula-code">I_MT(t) = A_tank · f_tank(t) · i_tank + A_rake · f_rake(t) · i_rake</code>
+          <code class="formula-code">N_mass = ceil( Q_kAh / (u · C_nom,kAh · k_temp) )</code>
+          <p>
+            Separates static sidewall/cone-floor polarization from mineral-scoured rotating rake trusses (<code class="mono">35–85 mA/m²</code>) and screens <code class="mono">Mg AZ63B/M1C</code>, <code class="mono">ASTM B418 Zn</code> (&lt;= 50 °C), and <code class="mono">HYAL Al-Zn-In</code> across resistivity, <code class="mono">[Cl⁻]</code>, and alkaline flotation <code class="mono">pH</code>.
+          </p>
+        </div>
+        <div class="formula-box">
+          <h3>3. SWRO Brine Derating &amp; Dwight Slurry Pipeline Groundbeds</h3>
+          <code class="formula-code">ε_Al(T &gt; 30°C) = max(1300, 2000 - 12·(T - 30)) Ah/kg</code>
+          <code class="formula-code">R_v = [ρ / (2π·L)] · ( ln(8L / d) - 1 ) ;  N = max(N_mass, N_curr)</code>
+          <p>
+            Applies DNV-RP-B401 warm-brine capacity derating in <code class="mono">35,000–68,000 ppm</code> SWRO outfalls and H.B. Dwight vertical/horizontal earth resistance for buried mining pipelines. Export crates are capped at <code class="mono">&lt;= 1,500 kg</code> gross per fumigation-free plywood crate.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>CathPro (Jiaozuo Huayu Magnesium Co., Ltd., Est. 2001)</strong><br>
+        Direct Foundry WhatsApp: <a href="https://wa.me/8615978781890" target="_blank" rel="noopener">+86 159 7878 1890</a> · Email: <a href="mailto:sales@cathprocp.com">sales@cathprocp.com</a> · Web: <a href="https://www.cathprocp.com" target="_blank" rel="noopener">https://www.cathprocp.com</a>
+      </div>
+      <div style="max-width:68ch;">
+        DNV Type Approval Certificate <code class="mono">TAS0000505</code> (<a href="https://approvalfinder.dnv.com/api/approval/document?id=TAS0000505" target="_blank" rel="noopener">DNV Approval Finder</a>) covers the <strong>CathPro HYAL Al-Zn-In sacrificial-anode alloy material only</strong>. Public tables display finished Unit Assembly Gross Weight (<code class="mono">kg</code>) and Fumigation-Free Plywood Crates (<code class="mono">&lt;= 1,500 kg</code> gross/crate). US magnesium shipments strictly <code class="mono">FOB Qingdao</code> or <code class="mono">EXW Jiaozuo</code> only.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* 36 Verified CathPro Industrial SKUs (Synced with ./industrial_mining_hx_skus.json & cathpro_public_skus.json) */
+      var SKUS = [
+        { sku: "CP-AD-11", alloyGroup: "AL", alloyCode: "AL", family: "Circular Disc HX Anode", role: "Manufacturer", std: "HYAL Al-Zn-In (alloy material only: DNV TAS0000505) · DNV-RP-B401", dims: "Ø300 × 60", grossKg: 11.50, kah: 22.60, dE: 0.25, u: 0.80, model: "mccoy_disc", geom: { d: 300, t: 60 }, modes: ["heat_exchanger", "swro_desalination"], url: "https://www.cathprocp.com/aluminum-anode-specifications.html" },
+        { sku: "CP-AD-9", alloyGroup: "AL", alloyCode: "AL", family: "Circular Disc HX Anode", role: "Manufacturer", std: "HYAL Al-Zn-In (alloy material only: DNV TAS0000505) · DNV-RP-B401", dims: "Ø360 × 40", grossKg: 9.00, kah: 17.60, dE: 0.25, u: 0.80, model: "mccoy_disc", geom: { d: 360, t: 40 }, modes: ["heat_exchanger", "swro_desalination"], url: "https://www.cathprocp.com/aluminum-anode-specifications.html" },
+        { sku: "CP-AD-7", alloyGroup: "AL", alloyCode: "AL", family: "Circular Disc HX Anode", role: "Manufacturer", std: "HYAL Al-Zn-In (alloy material only: DNV TAS0000505) · DNV-RP-B401", dims: "Ø300 × 40", grossKg: 7.50, kah: 14.60, dE: 0.25, u: 0.80, model: "mccoy_disc", geom: { d: 300, t: 40 }, modes: ["heat_exchanger", "swro_desalination"], url: "https://www.cathprocp.com/aluminum-anode-specifications.html" },
+        { sku: "AL4-012", alloyGroup: "AL", alloyCode: "AL", family: "Bolt-Through Disc HX Anode", role: "Manufacturer", std: "HYAL Al-Zn-In (alloy material only: DNV TAS0000505) · DNV-RP-B401", dims: "Ø205 × 50 (Bolt-Through)", grossKg: 4.40, kah: 8.00, dE: 0.25, u: 0.80, model: "mccoy_disc", geom: { d: 205, t: 50 }, modes: ["heat_exchanger", "swro_desalination"], url: "https://www.cathprocp.com/models/al4-012-disc-heat-exchanger-aluminum-anode.html" },
+        { sku: "CP-AD-4", alloyGroup: "AL", alloyCode: "AL", family: "Circular Disc HX Anode", role: "Manufacturer", std: "HYAL Al-Zn-In (alloy material only: DNV TAS0000505) · DNV-RP-B401", dims: "Ø200 × 50", grossKg: 4.00, kah: 7.60, dE: 0.25, u: 0.80, model: "mccoy_disc", geom: { d: 200, t: 50 }, modes: ["heat_exchanger", "swro_desalination"], url: "https://www.cathprocp.com/aluminum-anode-specifications.html" },
+        { sku: "CP-AD-3", alloyGroup: "AL", alloyCode: "AL", family: "Circular Disc HX Anode", role: "Manufacturer", std: "HYAL Al-Zn-In (alloy material only: DNV TAS0000505) · DNV-RP-B401", dims: "Ø180 × 50", grossKg: 3.50, kah: 6.60, dE: 0.25, u: 0.80, model: "mccoy_disc", geom: { d: 180, t: 50 }, modes: ["heat_exchanger"], url: "https://www.cathprocp.com/aluminum-anode-specifications.html" },
+        { sku: "CP-AD-2", alloyGroup: "AL", alloyCode: "AL", family: "Circular Disc HX Anode", role: "Manufacturer", std: "HYAL Al-Zn-In (alloy material only: DNV TAS0000505) · DNV-RP-B401", dims: "Ø120 × 100", grossKg: 2.50, kah: 4.60, dE: 0.25, u: 0.80, model: "mccoy_disc", geom: { d: 120, t: 100 }, modes: ["heat_exchanger"], url: "https://www.cathprocp.com/aluminum-anode-specifications.html" },
+
+        { sku: "ZEP Style B (Ø279)", alloyGroup: "ZN", alloyCode: "ZN", family: "Condenser Disc Zinc Anode", role: "Manufacturer", std: "ASTM B418 Type I/II · MIL-DTL-18001L", dims: "Ø279 × 25", grossKg: 11.55, kah: 8.50, dE: 0.25, u: 0.80, model: "mccoy_disc", geom: { d: 279, t: 25 }, modes: ["heat_exchanger", "swro_desalination", "mining_thickener"], url: "https://www.cathprocp.com/zinc-anode-specifications.html" },
+        { sku: "ZEP Style B (Ø229)", alloyGroup: "ZN", alloyCode: "ZN", family: "Condenser Disc Zinc Anode", role: "Manufacturer", std: "ASTM B418 Type I/II · MIL-DTL-18001L", dims: "Ø229 × 25", grossKg: 7.74, kah: 5.69, dE: 0.25, u: 0.80, model: "mccoy_disc", geom: { d: 229, t: 25 }, modes: ["heat_exchanger", "swro_desalination", "mining_thickener"], url: "https://www.cathprocp.com/zinc-anode-specifications.html" },
+        { sku: "ZEP Style B (Ø152)", alloyGroup: "ZN", alloyCode: "ZN", family: "Condenser Disc Zinc Anode", role: "Manufacturer", std: "ASTM B418 Type I/II · MIL-DTL-18001L", dims: "Ø152 × 25", grossKg: 3.50, kah: 2.57, dE: 0.25, u: 0.80, model: "mccoy_disc", geom: { d: 152, t: 25 }, modes: ["heat_exchanger"], url: "https://www.cathprocp.com/zinc-anode-specifications.html" },
+        { sku: "ZEP Style B (Ø127)", alloyGroup: "ZN", alloyCode: "ZN", family: "Condenser Disc Zinc Anode", role: "Manufacturer", std: "ASTM B418 Type I/II · MIL-DTL-18001L", dims: "Ø127 × 25", grossKg: 2.33, kah: 1.72, dE: 0.25, u: 0.80, model: "mccoy_disc", geom: { d: 127, t: 25 }, modes: ["heat_exchanger"], url: "https://www.cathprocp.com/zinc-anode-specifications.html" },
+        { sku: "ZEP Style B (Ø102)", alloyGroup: "ZN", alloyCode: "ZN", family: "Condenser Disc Zinc Anode", role: "Manufacturer", std: "ASTM B418 Type I/II · MIL-DTL-18001L", dims: "Ø102 × 25", grossKg: 1.54, kah: 1.13, dE: 0.25, u: 0.80, model: "mccoy_disc", geom: { d: 102, t: 25 }, modes: ["heat_exchanger"], url: "https://www.cathprocp.com/zinc-anode-specifications.html" },
+        { sku: "ZEP Style C", alloyGroup: "ZN", alloyCode: "ZN", family: "Semi-Circular Waterbox Slab", role: "Manufacturer", std: "ASTM B418 Type I/II · MIL-DTL-18001L", dims: "Ø305 Semi-Circ × 25", grossKg: 11.13, kah: 8.19, dE: 0.25, u: 0.80, model: "mccoy_disc", geom: { d: 220, t: 25 }, modes: ["heat_exchanger"], url: "https://www.cathprocp.com/zinc-anode-specifications.html" },
+        { sku: "ZEP Style A", alloyGroup: "ZN", alloyCode: "ZN", family: "Square Condenser Slab", role: "Manufacturer", std: "ASTM B418 Type I/II · MIL-DTL-18001L", dims: "152 × 152 × 25", grossKg: 4.35, kah: 3.20, dE: 0.25, u: 0.80, model: "mccoy_flush", geom: { L: 152, W: 152, H: 25 }, modes: ["heat_exchanger"], url: "https://www.cathprocp.com/zinc-anode-specifications.html" },
+        { sku: "ZBS", alloyGroup: "ZN", alloyCode: "ZN", family: "Strap-Core Condenser Bar", role: "Manufacturer", std: "ASTM B418 Type I/II · MIL-DTL-18001L", dims: "356 × 76 × 44", grossKg: 9.01, kah: 6.63, dE: 0.25, u: 0.85, model: "mccoy_flush", geom: { L: 356, W: 76, H: 44 }, modes: ["heat_exchanger", "mining_thickener", "swro_desalination"], url: "https://www.cathprocp.com/zinc-anode-specifications.html" },
+        { sku: "ZBP", alloyGroup: "ZN", alloyCode: "ZN", family: "Pipe-Core Condenser Bar", role: "Manufacturer", std: "ASTM B418 Type I/II · MIL-DTL-18001L", dims: "356 × 38 × 38", grossKg: 3.82, kah: 2.81, dE: 0.25, u: 0.85, model: "dwight_standoff", geom: { L: 356, W: 38, H: 38 }, modes: ["heat_exchanger", "mining_thickener"], url: "https://www.cathprocp.com/zinc-anode-specifications.html" },
+        { sku: "ZHS-42", alloyGroup: "ZN", alloyCode: "ZN", family: "Heavy Tank & Sump Zinc Slab", role: "Manufacturer", std: "ASTM B418 Type I/II · MIL-DTL-18001L", dims: "305 × 152 × 64", grossKg: 19.72, kah: 14.51, dE: 0.25, u: 0.85, model: "mccoy_flush", geom: { L: 305, W: 152, H: 64 }, modes: ["mining_thickener", "swro_desalination"], url: "https://www.cathprocp.com/zinc-anode-specifications.html" },
+        { sku: "ZHS-23", alloyGroup: "ZN", alloyCode: "ZN", family: "Tank & Sump Zinc Slab", role: "Manufacturer", std: "ASTM B418 Type I/II · MIL-DTL-18001L", dims: "305 × 152 × 32", grossKg: 10.28, kah: 7.57, dE: 0.25, u: 0.85, model: "mccoy_flush", geom: { L: 305, W: 152, H: 32 }, modes: ["mining_thickener", "swro_desalination", "heat_exchanger"], url: "https://www.cathprocp.com/zinc-anode-specifications.html" },
+        { sku: "ZN23-001", alloyGroup: "ZN", alloyCode: "ZN", family: "U-Bolt / Strap Rake & Tank Bar", role: "Manufacturer", std: "ASTM B418 Type I · MIL-DTL-18001L", dims: "550 × 65 × 55 (Bar)", grossKg: 11.40, kah: 8.19, dE: 0.25, u: 0.85, model: "dwight_standoff", geom: { L: 550, W: 65, H: 55 }, modes: ["mining_thickener", "swro_desalination"], url: "https://www.cathprocp.com/models/zn23-001-ubolt-ballast-zinc-anode.html" },
+
+        { sku: "CP-AF-21", alloyGroup: "AL", alloyCode: "AL", family: "Flush Structural & Brine Anode", role: "Manufacturer", std: "HYAL Al-Zn-In (alloy material only: DNV TAS0000505) · DNV-RP-B401", dims: "500 × (115+135) × 130", grossKg: 23.00, kah: 41.00, dE: 0.25, u: 0.85, model: "mccoy_flush", geom: { L: 500, W: 125, H: 130 }, modes: ["swro_desalination", "mining_thickener"], url: "https://www.cathprocp.com/aluminum-anode-specifications.html" },
+        { sku: "CP-AF-20", alloyGroup: "AL", alloyCode: "AL", family: "Slender Screen & Column Anode", role: "Manufacturer", std: "HYAL Al-Zn-In (alloy material only: DNV TAS0000505) · DNV-RP-B401", dims: "1500 × (65+75) × 70", grossKg: 21.50, kah: 39.60, dE: 0.25, u: 0.85, model: "mccoy_flush", geom: { L: 1500, W: 70, H: 70 }, modes: ["swro_desalination", "mining_thickener"], url: "https://www.cathprocp.com/aluminum-anode-specifications.html" },
+        { sku: "CP-AF-18", alloyGroup: "AL", alloyCode: "AL", family: "Flush Structural & Brine Anode", role: "Manufacturer", std: "HYAL Al-Zn-In (alloy material only: DNV TAS0000505) · DNV-RP-B401", dims: "500 × (110+130) × 120", grossKg: 20.00, kah: 36.00, dE: 0.25, u: 0.85, model: "mccoy_flush", geom: { L: 500, W: 120, H: 120 }, modes: ["swro_desalination", "mining_thickener"], url: "https://www.cathprocp.com/aluminum-anode-specifications.html" },
+        { sku: "CP-AF-12", alloyGroup: "AL", alloyCode: "AL", family: "Flush Screen & Rake Arm Anode", role: "Manufacturer", std: "HYAL Al-Zn-In (alloy material only: DNV TAS0000505) · DNV-RP-B401", dims: "1000 × (58.5+78.5) × 68", grossKg: 13.20, kah: 24.00, dE: 0.25, u: 0.85, model: "mccoy_flush", geom: { L: 1000, W: 68.5, H: 68 }, modes: ["swro_desalination", "mining_thickener"], url: "https://www.cathprocp.com/aluminum-anode-specifications.html" },
+        { sku: "CP-AF-9", alloyGroup: "AL", alloyCode: "AL", family: "Compact Pump Column Anode", role: "Manufacturer", std: "HYAL Al-Zn-In (alloy material only: DNV TAS0000505) · DNV-RP-B401", dims: "800 × (56+74) × 65", grossKg: 10.00, kah: 18.00, dE: 0.25, u: 0.85, model: "mccoy_flush", geom: { L: 800, W: 65, H: 65 }, modes: ["swro_desalination", "mining_thickener"], url: "https://www.cathprocp.com/aluminum-anode-specifications.html" },
+        { sku: "CP-AS-22", alloyGroup: "AL", alloyCode: "AL", family: "Stand-Off Sump & Intake Anode", role: "Manufacturer", std: "HYAL Al-Zn-In (alloy material only: DNV TAS0000505) · DNV-RP-B401", dims: "500 × (115+135) × 130", grossKg: 23.00, kah: 44.00, dE: 0.25, u: 0.90, model: "dwight_standoff", geom: { L: 500, W: 125, H: 130 }, modes: ["swro_desalination", "mining_thickener"], url: "https://www.cathprocp.com/aluminum-anode-specifications.html" },
+        { sku: "CP-AS-33", alloyGroup: "AL", alloyCode: "AL", family: "Stand-Off Desalination Forebay", role: "Manufacturer", std: "HYAL Al-Zn-In (alloy material only: DNV TAS0000505) · DNV-RP-B401", dims: "750 × (115+135) × 130", grossKg: 35.00, kah: 66.00, dE: 0.25, u: 0.90, model: "dwight_standoff", geom: { L: 750, W: 125, H: 130 }, modes: ["swro_desalination"], url: "https://www.cathprocp.com/aluminum-anode-specifications.html" },
+        { sku: "CP-AS-52", alloyGroup: "AL", alloyCode: "AL", family: "Heavy Stand-Off Intake Forebay", role: "Manufacturer", std: "HYAL Al-Zn-In (alloy material only: DNV TAS0000505) · DNV-RP-B401", dims: "1250 × (115+135) × 130", grossKg: 55.00, kah: 104.00, dE: 0.25, u: 0.90, model: "dwight_standoff", geom: { L: 1250, W: 125, H: 130 }, modes: ["swro_desalination"], url: "https://www.cathprocp.com/aluminum-anode-specifications.html" },
+
+        { sku: "MG14-009", alloyGroup: "MG", alloyCode: "MG_STD", family: "14 kg Trapezoid Rod-Core Mg", role: "Manufacturer", std: "ASTM B843 AZ63B / M1C · EN 12438", dims: "560 × 127 × 127 (Trapezoid)", grossKg: 14.00, kah: 15.40, dE: 0.70, u: 0.85, model: "dwight_standoff", geom: { L: 560, W: 127, H: 127, colL: 760, colD: 203 }, modes: ["mining_thickener", "mining_pipeline"], url: "https://www.cathprocp.com/models/mg14-009-14kg-trapezoid-magnesium-anode.html" },
+        { sku: "HY-MG-S22-01", alloyGroup: "MG", alloyCode: "MG_STD", family: "22 kg Heavy Trapezoid Mg", role: "Manufacturer", std: "ASTM B843 AZ63B / M1C · EN 12438", dims: "830 × 135 × 135 (Trapezoid)", grossKg: 22.00, kah: 24.20, dE: 0.70, u: 0.85, model: "dwight_standoff", geom: { L: 830, W: 135, H: 135, colL: 1030, colD: 220 }, modes: ["mining_thickener", "mining_pipeline"], url: "https://www.cathprocp.com/models/hy-mg-s22-22kg-trapezoid-magnesium-anode.html" },
+        { sku: "MG-32S5", alloyGroup: "MG", alloyCode: "MG_STD", family: "S-Profile Trapezoid Cast Mg", role: "Manufacturer", std: "ASTM B843 AZ63B / M1C · ASTM G97", dims: "535 × 127 × 127", grossKg: 14.50, kah: 15.95, dE: 0.70, u: 0.85, model: "dwight_standoff", geom: { L: 535, W: 127, H: 127, colL: 735, colD: 203 }, modes: ["mining_thickener", "mining_pipeline"], url: "https://www.cathprocp.com/magnesium-anode-specifications.html" },
+        { sku: "MG-48S5", alloyGroup: "MG", alloyCode: "MG_STD", family: "Heavy S-Profile Trapezoid Mg", role: "Manufacturer", std: "ASTM B843 AZ63B / M1C · ASTM G97", dims: "795 × 127 × 127", grossKg: 21.80, kah: 23.98, dE: 0.70, u: 0.85, model: "dwight_standoff", geom: { L: 795, W: 127, H: 127, colL: 995, colD: 203 }, modes: ["mining_thickener", "mining_pipeline"], url: "https://www.cathprocp.com/magnesium-anode-specifications.html" },
+        { sku: "PKG-HP-32D5", alloyGroup: "MG", alloyCode: "MG_HP", family: "Prepackaged Bagged HP Mg", role: "Manufacturer", std: "ASTM B843 M1C + 75/20/5 Backfill", dims: "Bag Ø203 × 711", grossKg: 33.60, kah: 15.95, dE: 0.85, u: 0.85, model: "dwight_vertical_soil", geom: { colL: 950, colD: 220 }, modes: ["mining_pipeline"], url: "https://www.cathprocp.com/prepackaged-magnesium-anodes.html" },
+        { sku: "PKG-HP-17D3", alloyGroup: "MG", alloyCode: "MG_HP", family: "Prepackaged Bagged HP Mg", role: "Manufacturer", std: "ASTM B843 M1C + 75/20/5 Backfill", dims: "Bag Ø191 × 864", grossKg: 20.40, kah: 8.47, dE: 0.85, u: 0.85, model: "dwight_vertical_soil", geom: { colL: 864, colD: 191 }, modes: ["mining_pipeline"], url: "https://www.cathprocp.com/prepackaged-magnesium-anodes.html" },
+        { sku: "PKG-HP-48D5", alloyGroup: "MG", alloyCode: "MG_HP", family: "Prepackaged Bagged HP Mg", role: "Manufacturer", std: "ASTM B843 M1C + 75/20/5 Backfill", dims: "Bag Ø203 × 965", grossKg: 45.00, kah: 23.98, dE: 0.85, u: 0.85, model: "dwight_vertical_soil", geom: { colL: 1150, colD: 225 }, modes: ["mining_pipeline"], url: "https://www.cathprocp.com/prepackaged-magnesium-anodes.html" },
+        { sku: "AZ63B-17D3", alloyGroup: "MG", alloyCode: "MG_STD", family: "Prepackaged AZ63B Mg (Supplier)", role: "Supplier", std: "ASTM B843 AZ63B + 75/20/5 Backfill", dims: "Bag Ø191 × 864", grossKg: 20.40, kah: 8.47, dE: 0.65, u: 0.85, model: "dwight_vertical_soil", geom: { colL: 864, colD: 191 }, modes: ["mining_pipeline"], url: "https://www.cathprocp.com/models/az63b-17d3-standard-magnesium-anode.html" },
+        { sku: "ZR-02", alloyGroup: "ZN", alloyCode: "ZN_RIBBON", family: "Diamond Zinc Ribbon (61m Coil)", role: "Manufacturer", std: "ASTM B418 Type II Cd-Free · AMPP SP0177", dims: "15.88 × 22.23 × 61,000", grossKg: 108.90, kah: 80.52, dE: 0.25, u: 0.85, model: "dwight_ribbon", geom: { coilM: 61.0, dEq: 0.019 }, modes: ["mining_pipeline"], url: "https://www.cathprocp.com/models/zinc-ribbon-16x22-plus-astm-b418.html", unitLabel: "coils" }
+      ];
+
+      var PRESETS = {
+        mining_thickener: {
+          mode: "mining_thickener",
+          life: 5.0,
+          rho: 180,
+          tds: 3200,
+          cl: 850,
+          ph: 8.4,
+          temp: 28,
+          alloyFilter: "ALL",
+          preferredSku: "MG14-009",
+          schem: "panel-schem-mining",
+          mt_tank_dia_m: 28.0,
+          mt_wall_h_m: 4.2,
+          mt_rake_area_m2: 185,
+          mt_cone_factor: 1.03,
+          mt_tank_cd: 40,
+          mt_rake_cd: 65,
+          mt_fc_tank_final: 26,
+          mt_fc_rake_final: 75
+        },
+        heat_exchanger: {
+          mode: "heat_exchanger",
+          life: 3.0,
+          rho: 25,
+          tds: 35000,
+          cl: 19400,
+          ph: 8.0,
+          temp: 36,
+          alloyFilter: "ALL",
+          preferredSku: "CP-AD-11",
+          schem: "panel-schem-hx",
+          hx_tubesheet_mat: "cuni",
+          hx_galv_cd: 480,
+          hx_dia_m: 1.65,
+          hx_depth_m: 0.85,
+          hx_num_boxes: 2,
+          hx_passes: 2,
+          hx_tube_factor: 1.40,
+          hx_fc_box_final: 22,
+          hx_box_cd: 110,
+          hx_baffle_m2: 1.4
+        },
+        swro_desalination: {
+          mode: "swro_desalination",
+          life: 8.0,
+          rho: 17,
+          tds: 58000,
+          cl: 32000,
+          ph: 8.1,
+          temp: 35,
+          alloyFilter: "ALL",
+          preferredSku: "CP-AF-21",
+          schem: "panel-schem-mining",
+          sw_intake_m2: 340,
+          sw_column_m2: 110,
+          sw_duplex_m2: 32,
+          sw_brine_cd: 135,
+          sw_fc_final: 25,
+          sw_duplex_cd: 220
+        },
+        mining_pipeline: {
+          mode: "mining_pipeline",
+          life: 15.0,
+          rho: 1850,
+          tds: 1100,
+          cl: 240,
+          ph: 7.4,
+          temp: 22,
+          alloyFilter: "ALL",
+          preferredSku: "PKG-HP-32D5",
+          schem: "panel-schem-mining",
+          mp_od_mm: 610,
+          mp_len_m: 6000,
+          mp_fc_mean: 1.8,
+          mp_fc_final: 4.2,
+          mp_soil_cd: 18
+        }
+      };
+
+      var selectedSkuId = "MG14-009";
+      var lastComputedState = null;
+
+      function el(id) { return document.getElementById(id); }
+
+      function numVal(id, fallback, minV, maxV) {
+        var node = el(id);
+        if (!node) return fallback;
+        var v = parseFloat(node.value);
+        if (!isFinite(v)) return fallback;
+        if (typeof minV === "number" && v < minV) v = minV;
+        if (typeof maxV === "number" && v > maxV) v = maxV;
+        return v;
+      }
+
+      function activateSchematicTab(panelId) {
+        var tabs = document.querySelectorAll(".schem-tab");
+        for (var i = 0; i < tabs.length; i++) {
+          var t = tabs[i];
+          var targetId = t.getAttribute("data-target");
+          var isSel = (targetId === panelId);
+          t.setAttribute("aria-selected", isSel ? "true" : "false");
+          var p = el(targetId);
+          if (p) {
+            if (isSel) p.removeAttribute("hidden");
+            else p.setAttribute("hidden", "");
+          }
+        }
+      }
+
+      function syncModeFieldsets(mode) {
+        var map = {
+          mining_thickener: { fs: "fs-mining-thickener", tag: "MODE 1: MINING THICKENER" },
+          heat_exchanger: { fs: "fs-heat-exchanger", tag: "MODE 2: HX WATERBOX DISC" },
+          swro_desalination: { fs: "fs-swro-desalination", tag: "MODE 3: SWRO BRINE INTAKE" },
+          mining_pipeline: { fs: "fs-mining-pipeline", tag: "MODE 4: SLURRY PIPELINE" }
+        };
+        Object.keys(map).forEach(function (k) {
+          var fsNode = el(map[k].fs);
+          if (fsNode) {
+            if (k === mode) fsNode.removeAttribute("hidden");
+            else fsNode.setAttribute("hidden", "");
+          }
+        });
+        if (map[mode]) el("active-mode-badge").textContent = map[mode].tag;
+      }
+
+      /* Compute Depleted End-of-Life Single-Anode Resistance (ohms) */
+      function computeEndLifeResistanceOhm(item, rhoOhmM, mode) {
+        var g = item.geom;
+        if (item.model === "mccoy_disc") {
+          var dM = g.d / 1000.0;
+          var tM = g.t / 1000.0;
+          var areaInit = (Math.PI * 0.25 * dM * dM) + (Math.PI * dM * tM);
+          var areaFinal = Math.max(0.002, 0.55 * areaInit);
+          return (0.315 * rhoOhmM) / Math.sqrt(areaFinal);
+        }
+        if (item.model === "mccoy_flush") {
+          var Lm = g.L / 1000.0;
+          var Wm = g.W / 1000.0;
+          var Hm = g.H / 1000.0;
+          var aFlushInit = (Lm * Wm) + 2.0 * (Lm * Hm) + 2.0 * (Wm * Hm);
+          var aFlushFinal = Math.max(0.004, 0.55 * aFlushInit);
+          return (0.315 * rhoOhmM) / Math.sqrt(aFlushFinal);
+        }
+        if (item.model === "dwight_vertical_soil" || (mode === "mining_pipeline" && g.colL)) {
+          var Lcol = (g.colL || 900) / 1000.0;
+          var dCol = (g.colD || 200) / 1000.0;
+          var termSoil = Math.max(0.65, Math.log((8.0 * Lcol) / dCol) - 1.0);
+          return (rhoOhmM / (2.0 * Math.PI * Lcol)) * termSoil;
+        }
+        if (item.model === "dwight_ribbon") {
+          var Lrib = g.coilM || 61.0;
+          var dEq = g.dEq || 0.019;
+          var depthH = 1.2;
+          var termRib = Math.max(1.2, Math.log((2.0 * Lrib) / Math.sqrt(dEq * 2.0 * depthH)) - 1.0);
+          return (rhoOhmM / (2.0 * Math.PI * Lrib)) * termRib;
+        }
+        /* Modified Dwight Stand-Off / Tank Immersion */
+        var Li = (g.L || 500) / 1000.0;
+        var Wi = (g.W || 120) / 1000.0;
+        var Hi = (g.H || 120) / 1000.0;
+        var Lf = Math.max(0.18, 0.88 * Li);
+        var cPerimInit = 2.0 * (Wi + Hi);
+        var rInit = cPerimInit / (2.0 * Math.PI);
+        var rFinal = Math.max(0.018, rInit * Math.sqrt(1.0 - item.u * 0.82));
+        var lnTerm = Math.max(0.55, Math.log((4.0 * Lf) / rFinal) - 1.0);
+        return (rhoOhmM / (2.0 * Math.PI * Lf)) * lnTerm;
+      }
+
+      /* Thermal Capacity Factor per DNV-RP-B401 & ASTM B418 */
+      function computeThermalCapFactor(item, tempC) {
+        if (item.alloyGroup === "AL") {
+          if (tempC <= 30) return 1.0;
+          var effAh = Math.max(1300.0, 2000.0 - 12.0 * (tempC - 30.0));
+          return effAh / 2000.0;
+        }
+        return 1.0;
+      }
+
+      function evaluateAlloySuitability(mode, rhoCm, clPpm, ph, tempC) {
+        var mg = { status: "status-optimal", badge: "OPTIMAL CHOICE", text: "" };
+        var zn = { status: "status-optimal", badge: "COMPATIBLE", text: "" };
+        var al = { status: "status-optimal", badge: "HIGH CAPACITY", text: "" };
+
+        /* Magnesium screening */
+        if (mode === "swro_desalination" || rhoCm < 55) {
+          mg.status = "status-avoid";
+          mg.badge = "OVER-DRIVE / RAPID LOSS";
+          mg.text = "At ρ = " + rhoCm.toFixed(0) + " Ω·cm saline water, Mg (-1.55 to -1.70 V) over-polarizes coatings and consumes rapidly; select HYAL Al-Zn-In or ASTM B418 Zn.";
+        } else if (ph < 5.0) {
+          mg.status = "status-caution";
+          mg.badge = "ACID SELF-CORROSION";
+          mg.text = "At pH " + ph.toFixed(1) + " (< 5.0), acidic slurry accelerates parasitic H2 evolution on magnesium.";
+        } else {
+          mg.status = "status-optimal";
+          mg.badge = (rhoCm >= 120 || ph > 9.3 || mode === "mining_pipeline") ? "RECOMMENDED" : "VIABLE";
+          mg.text = "0.70–0.85 V driving voltage overcomes " + rhoCm.toFixed(0) + " Ω·cm resistivity and stays active in pH " + ph.toFixed(1) + " process water (US shipments: FOB Qingdao / EXW Jiaozuo only).";
+        }
+
+        /* Zinc screening */
+        if (tempC > 50) {
+          zn.status = "status-avoid";
+          zn.badge = "> 50 °C PASSIVATION RISK";
+          zn.text = "Operating temperature " + tempC.toFixed(0) + " °C exceeds ASTM B418 50 °C threshold (intergranular passivation / potential reversal risk).";
+        } else if (rhoCm > 350 && mode !== "mining_pipeline") {
+          zn.status = "status-caution";
+          zn.badge = "RESISTANCE-LIMITED";
+          zn.text = "In " + rhoCm.toFixed(0) + " Ω·cm water, 0.25 V driving potential limits end-of-life current per anode, requiring high unit counts.";
+        } else if (mode === "mining_pipeline" && rhoCm > 1500) {
+          zn.status = "status-caution";
+          zn.badge = "LOW SOIL OUTPUT";
+          zn.text = "Continuous zinc ribbon ZR-02 suits low-resistivity trenches (<= 1,200 Ω·cm); prepackaged ASTM B843 Mg leads at " + rhoCm.toFixed(0) + " Ω·cm.";
+        } else {
+          zn.status = "status-optimal";
+          zn.badge = (tempC <= 50 && rhoCm <= 160) ? "COMPATIBLE (<=50°C)" : "VIABLE";
+          zn.text = "Reliable -1.03 V vs Ag/AgCl clamping potential at " + tempC.toFixed(0) + " °C without hydrogen embrittlement risk on high-strength bolting.";
+        }
+
+        /* Aluminum screening */
+        if (mode === "mining_pipeline") {
+          al.status = "status-avoid";
+          al.badge = "NOT FOR BURIED SOIL";
+          al.text = "Al-Zn-In anodes passivate in unsaturated buried soil trenches; specify ASTM B843 prepackaged magnesium or ASTM B418 Type II zinc ribbon.";
+        } else if (ph > 9.6) {
+          al.status = "status-avoid";
+          al.badge = "HIGH-LIME pH ATTACK";
+          al.text = "At pH " + ph.toFixed(1) + " (> 9.6 alkaline flotation slurry), aluminum suffers amphoteric hydroxide self-dissolution; specify ASTM B843 Mg.";
+        } else if (clPpm < 1500) {
+          al.status = "status-caution";
+          al.badge = "LOW-CHLORIDE CAUTION";
+          al.text = "[Cl⁻] = " + clPpm.toFixed(0) + " ppm (< 1,500 ppm) risks incomplete Al2O3 film depassivation; verify halide activity or use Mg/Zn.";
+        } else if (clPpm < 3000) {
+          al.status = "status-caution";
+          al.badge = "BRACKISH BORDERLINE";
+          al.text = "[Cl⁻] = " + clPpm.toFixed(0) + " ppm is transitional; HYAL Al-Zn-In (alloy material certified under DNV TAS0000505) excels above 3,000 ppm Cl⁻.";
+        } else {
+          al.status = "status-optimal";
+          al.badge = "RECOMMENDED (2,000 Ah/kg)";
+          al.text = "High chloride (" + clPpm.toFixed(0) + " ppm) fully activates HYAL Al-Zn-In (alloy material only certified under DNV TAS0000505) for minimum gross weight.";
+        }
+
+        ["mg", "zn", "al"].forEach(function (key) {
+          var info = (key === "mg") ? mg : (key === "zn" ? zn : al);
+          var card = el("card-" + key);
+          card.className = "alloy-card " + info.status;
+          el("badge-" + key).textContent = info.badge;
+          el("desc-" + key).textContent = info.text;
+        });
+      }
+
+      function computeDemand(mode, lifeYr) {
+        if (mode === "mining_thickener") {
+          var D = numVal("mt_tank_dia_m", 28.0, 1, 200);
+          var H = numVal("mt_wall_h_m", 4.2, 0.5, 40);
+          var Arake = numVal("mt_rake_area_m2", 185, 1, 10000);
+          var kCone = numVal("mt_cone_factor", 1.03, 1.0, 1.5);
+          var iTank = numVal("mt_tank_cd", 40, 5, 300) / 1000.0;
+          var iRake = numVal("mt_rake_cd", 65, 5, 400) / 1000.0;
+          var fcTankF = numVal("mt_fc_tank_final", 26, 1, 100) / 100.0;
+          var fcRakeF = numVal("mt_fc_rake_final", 75, 1, 100) / 100.0;
+          var fcTankM = (fcTankF >= 0.99) ? 1.0 : (0.55 * fcTankF);
+          var fcRakeM = (fcRakeF >= 0.99) ? 1.0 : (0.60 * fcRakeF);
+
+          var Atank = (Math.PI * D * H) + (kCone * Math.PI * 0.25 * D * D);
+          var Imean = (Atank * fcTankM * iTank) + (Arake * fcRakeM * iRake);
+          var Ifinal = (Atank * fcTankF * iTank) + (Arake * fcRakeF * iRake);
+          var Qkah = (Imean * lifeYr * 8766.0) / 1000.0;
+
+          return {
+            processLabel: "Mining Concentrator Thickener / Clarifier & Rake Arms",
+            totalAreaM2: Atank + Arake,
+            areaNote: "Tank " + Atank.toFixed(0) + " m² + Rake/Col " + Arake.toFixed(0) + " m²",
+            Imean: Imean,
+            Ifinal: Ifinal,
+            Qkah: Qkah,
+            compartmentMultiple: 1,
+            extra: { D: D, H: H, iRakeMa: iRake * 1000.0 }
+          };
+        }
+
+        if (mode === "heat_exchanger") {
+          var Dhx = numVal("hx_dia_m", 1.65, 0.2, 10);
+          var Lhx = numVal("hx_depth_m", 0.85, 0.1, 6);
+          var nBox = Math.max(1, Math.round(numVal("hx_num_boxes", 2, 1, 24)));
+          var nPass = Math.max(1, Math.round(numVal("hx_passes", 2, 1, 8)));
+          var kTube = numVal("hx_tube_factor", 1.40, 1.0, 2.5);
+          var iGalv = numVal("hx_galv_cd", 480, 50, 1500) / 1000.0;
+          var fcBoxF = numVal("hx_fc_box_final", 22, 1, 100) / 100.0;
+          var fcBoxM = (fcBoxF >= 0.99) ? 1.0 : (0.50 * fcBoxF);
+          var iBox = numVal("hx_box_cd", 110, 20, 400) / 1000.0;
+          var Abaf = numVal("hx_baffle_m2", 1.4, 0, 50);
+
+          var AtsPlanar = Math.PI * 0.25 * Dhx * Dhx;
+          var AtsEff = nBox * AtsPlanar * kTube;
+          var AboxGross = nBox * ((Math.PI * Dhx * Lhx) + (1.15 * AtsPlanar) + Abaf);
+
+          var Igalv = AtsEff * iGalv;
+          var IboxM = AboxGross * fcBoxM * iBox;
+          var IboxF = AboxGross * fcBoxF * iBox;
+          var ImeanHx = Igalv + IboxM;
+          var IfinalHx = Igalv + IboxF;
+          var QkahHx = (ImeanHx * lifeYr * 8766.0) / 1000.0;
+
+          return {
+            processLabel: "Shell-&-Tube Heat Exchanger Channel / Condenser Waterbox",
+            totalAreaM2: AtsEff + AboxGross,
+            areaNote: "Tube-sheet eff. " + AtsEff.toFixed(1) + " m² + Box " + AboxGross.toFixed(1) + " m²",
+            Imean: ImeanHx,
+            Ifinal: IfinalHx,
+            Qkah: QkahHx,
+            compartmentMultiple: nBox * nPass,
+            extra: { Igalv: Igalv, iGalvMa: iGalv * 1000.0, nComp: nBox * nPass, Dhx: Dhx }
+          };
+        }
+
+        if (mode === "swro_desalination") {
+          var Aint = numVal("sw_intake_m2", 340, 1, 50000);
+          var Acol = numVal("sw_column_m2", 110, 0, 10000);
+          var Adup = numVal("sw_duplex_m2", 32, 0, 5000);
+          var iBrine = numVal("sw_brine_cd", 135, 30, 400) / 1000.0;
+          var fcSwF = numVal("sw_fc_final", 25, 1, 100) / 100.0;
+          var fcSwM = (fcSwF >= 0.99) ? 1.0 : (0.50 * fcSwF);
+          var iDup = numVal("sw_duplex_cd", 220, 40, 600) / 1000.0;
+
+          var Acs = Aint + Acol;
+          var Idup = Adup * iDup;
+          var ImeanSw = (Acs * fcSwM * iBrine) + Idup;
+          var IfinalSw = (Acs * fcSwF * iBrine) + Idup;
+          var QkahSw = (ImeanSw * lifeYr * 8766.0) / 1000.0;
+
+          return {
+            processLabel: "SWRO Seawater Desalination Intake Screen, Brine Sump & Pump Column",
+            totalAreaM2: Acs + Adup,
+            areaNote: "Steel " + Acs.toFixed(0) + " m² + Coupled Duplex " + Adup.toFixed(0) + " m²",
+            Imean: ImeanSw,
+            Ifinal: IfinalSw,
+            Qkah: QkahSw,
+            compartmentMultiple: 1,
+            extra: {}
+          };
+        }
+
+        /* Mode 4: Mining Buried Slurry Pipeline */
+        var odM = numVal("mp_od_mm", 610, 30, 3000) / 1000.0;
+        var lenM = numVal("mp_len_m", 6000, 50, 250000);
+        var fcMpM = numVal("mp_fc_mean", 1.8, 0.1, 100) / 100.0;
+        var fcMpF = numVal("mp_fc_final", 4.2, 0.1, 100) / 100.0;
+        var iSoil = numVal("mp_soil_cd", 18, 2, 120) / 1000.0;
+
+        var Apipe = Math.PI * odM * lenM;
+        var ImeanMp = Apipe * fcMpM * iSoil;
+        var IfinalMp = Apipe * fcMpF * iSoil;
+        var QkahMp = (ImeanMp * lifeYr * 8766.0) / 1000.0;
+
+        return {
+          processLabel: "Mining Slurry & Process Water Buried Steel Pipeline",
+          totalAreaM2: Apipe,
+          areaNote: "Buried pipe area: " + Apipe.toFixed(0) + " m² (" + (lenM / 1000.0).toFixed(1) + " km)",
+          Imean: ImeanMp,
+          Ifinal: IfinalMp,
+          Qkah: QkahMp,
+          compartmentMultiple: 1,
+          extra: { odMm: odM * 1000.0, lenM: lenM }
+        };
+      }
+
+      function escapeHtml(s) {
+        return String(s)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function runSolver() {
+        var mode = el("process_mode").value;
+        syncModeFieldsets(mode);
+
+        var lifeYr = numVal("design_life_yr", 5.0, 0.5, 50);
+        var rhoCm = numVal("rho_ohm_cm", 180, 5, 50000);
+        var rhoM = rhoCm / 100.0;
+        var tdsPpm = numVal("tds_ppm", 3200, 10, 100000);
+        var clPpm = numVal("chloride_ppm", 850, 1, 60000);
+        var ph = numVal("ph_val", 8.4, 2.0, 13.5);
+        var tempC = numVal("temp_c", 28, 0, 95);
+        var alloyFilter = el("alloy_filter").value;
+
+        var demand = computeDemand(mode, lifeYr);
+        evaluateAlloySuitability(mode, rhoCm, clPpm, ph, tempC);
+
+        var candidates = SKUS.filter(function (item) {
+          if (item.modes.indexOf(mode) === -1) return false;
+          if (alloyFilter !== "ALL" && item.alloyGroup !== alloyFilter) return false;
+          return true;
+        });
+        if (candidates.length === 0) {
+          candidates = SKUS.filter(function (item) { return item.modes.indexOf(mode) !== -1; });
+        }
+
+        var rows = candidates.map(function (item) {
+          var kTemp = computeThermalCapFactor(item, tempC);
+          var usableUnitKah = item.u * item.kah * kTemp;
+          var nMass = Math.max(1, Math.ceil(demand.Qkah / usableUnitKah));
+
+          var rEnd = computeEndLifeResistanceOhm(item, rhoM, mode);
+          var iAf = item.dE / Math.max(0.005, rEnd);
+          var nCurr = Math.max(1, Math.ceil(demand.Ifinal / iAf));
+
+          var rawQty = Math.max(nMass, nCurr);
+          var mult = demand.compartmentMultiple || 1;
+          var finalQty = (mult > 1) ? (Math.ceil(rawQty / mult) * mult) : rawQty;
+
+          var govBy = (nCurr > nMass) ? "Current" : "Capacity";
+          if (finalQty > rawQty) govBy += " + Pass Sym";
+
+          var totalGrossKg = finalQty * item.grossKg;
+          var crates = Math.max(1, Math.ceil(totalGrossKg / 1500.0));
+
+          return {
+            item: item,
+            usableUnitKah: usableUnitKah,
+            rEnd: rEnd,
+            iAf: iAf,
+            nMass: nMass,
+            nCurr: nCurr,
+            qty: finalQty,
+            govBy: govBy,
+            totalGrossKg: totalGrossKg,
+            crates: crates,
+            unitWord: item.unitLabel || "pcs"
+          };
+        });
+
+        var chosen = null;
+        for (var i = 0; i < rows.length; i++) {
+          if (rows[i].item.sku === selectedSkuId) {
+            chosen = rows[i];
+            break;
+          }
+        }
+        if (!chosen && rows.length > 0) {
+          chosen = rows[0];
+          selectedSkuId = chosen.item.sku;
+        }
+
+        /* Render Table Rows */
+        var tbody = el("sku-tbody");
+        var htmlParts = [];
+        for (var r = 0; r < rows.length; r++) {
+          var row = rows[r];
+          var it = row.item;
+          var isSel = (it.sku === selectedSkuId);
+          htmlParts.push(
+            '<tr class="' + (isSel ? 'is-selected' : '') + '">' +
+              '<th scope="row"><a href="' + escapeHtml(it.url) + '" target="_blank" rel="noopener" class="mono" style="color:inherit;">' + escapeHtml(it.sku) + '</a></th>' +
+              '<td>' + escapeHtml(it.std) + '</td>' +
+              '<td class="mono">' + escapeHtml(it.dims) + '</td>' +
+              '<td class="num">' + it.grossKg.toFixed(2) + '</td>' +
+              '<td class="num">' + it.kah.toFixed(2) + '</td>' +
+              '<td class="num">' + row.iAf.toFixed(3) + '</td>' +
+              '<td class="num"><strong>' + row.qty + ' ' + escapeHtml(row.unitWord) + '</strong> <span class="gov-tag">' + escapeHtml(row.govBy) + '</span></td>' +
+              '<td class="num"><strong>' + row.totalGrossKg.toFixed(1) + '</strong></td>' +
+              '<td class="num">' + row.crates + ' crate' + (row.crates > 1 ? 's' : '') + '</td>' +
+              '<td><button type="button" class="select-sku-btn" data-sku="' + escapeHtml(it.sku) + '" aria-pressed="' + (isSel ? 'true' : 'false') + '">' + (isSel ? 'Active MTO' : 'Select') + '</button></td>' +
+            '</tr>'
+          );
+        }
+        tbody.innerHTML = htmlParts.join("");
+
+        /* Update Top KPIs */
+        el("kpi-current").textContent = demand.Imean.toFixed(2) + " / " + demand.Ifinal.toFixed(2) + " A";
+        el("kpi-area-sub").textContent = demand.areaNote;
+        el("kpi-charge").textContent = demand.Qkah.toFixed(1) + " kAh";
+        el("kpi-life-sub").textContent = "Over " + lifeYr.toFixed(1) + " yr outage interval";
+
+        if (chosen) {
+          el("governing-limit-pill").textContent = "GOVERNING: " + chosen.govBy.toUpperCase();
+          el("kpi-selected-qty").textContent = chosen.qty + " " + chosen.unitWord + " · " + chosen.item.sku;
+          el("kpi-unit-spec").textContent = chosen.item.grossKg.toFixed(2) + " kg gross | " + chosen.item.kah.toFixed(2) + " kAh";
+          el("kpi-total-gross").textContent = chosen.totalGrossKg.toFixed(1) + " kg";
+          el("kpi-crates").textContent = chosen.crates + " Fumigation-Free Plywood Crate" + (chosen.crates > 1 ? "s" : "") + " (<=1,500 kg)";
+
+          /* Update SVG Schematic A (Mining / Tank / Brine) */
+          var mtDimTxt = (mode === "mining_thickener")
+            ? ("TANK: Ø" + numVal("mt_tank_dia_m", 28).toFixed(1) + " m × " + numVal("mt_wall_h_m", 4.2).toFixed(1) + " m")
+            : (mode === "swro_desalination" ? ("SWRO SUMP: " + demand.totalAreaM2.toFixed(0) + " m² Wetted") : ("PIPELINE: Ø" + numVal("mp_od_mm", 610).toFixed(0) + " mm × " + (numVal("mp_len_m", 6000) / 1000).toFixed(1) + " km"));
+          el("svg-mt-dim").textContent = mtDimTxt;
+          el("svg-mt-chem").textContent = "TDS " + tdsPpm.toFixed(0) + " ppm | ρ " + rhoCm.toFixed(0) + " Ω·cm | pH " + ph.toFixed(1);
+          el("svg-mt-sku").textContent = "ANODE BANK: " + chosen.qty + " " + chosen.unitWord + " " + chosen.item.sku;
+          el("svg-mt-curr").textContent = "DEMAND: " + demand.Imean.toFixed(1) + " A mean / " + demand.Ifinal.toFixed(1) + " A end";
+          el("svg-mt-rake").textContent = (mode === "mining_thickener")
+            ? ("RAKE ZONE: " + numVal("mt_rake_cd", 65).toFixed(0) + " mA/m² Slurry Scour")
+            : ("TEMP: " + tempC.toFixed(0) + " °C | Cl⁻ " + clPpm.toFixed(0) + " ppm");
+          el("svg-mt-mass").textContent = "SHIPMENT GROSS: " + chosen.totalGrossKg.toFixed(1) + " kg (" + chosen.crates + " Crate" + (chosen.crates > 1 ? "s" : "") + ")";
+
+          /* Update SVG Schematic B (Heat Exchanger Waterbox) */
+          var hxGalvA = (demand.extra && demand.extra.Igalv) ? demand.extra.Igalv : (demand.Imean * 0.85);
+          var hxGalvMa = numVal("hx_galv_cd", 480);
+          var hxComp = (demand.extra && demand.extra.nComp) ? demand.extra.nComp : 2;
+          var perPass = Math.max(1, Math.round(chosen.qty / hxComp));
+          el("svg-hx-couple").textContent = "COUPLE: " + hxGalvMa.toFixed(0) + " mA/m² Tube-Sheet";
+          el("svg-hx-galv").textContent = "GALVANIC DRAIN: " + hxGalvA.toFixed(2) + " A";
+          var cleanDim = chosen.item.dims.replace(/\s*\([^)]*\)/g, "").trim();
+          el("svg-hx-sku").textContent = "MODEL: " + chosen.item.sku + " (" + cleanDim + ")";
+          el("svg-hx-qty").textContent = "TOTAL QTY: " + chosen.qty + " " + chosen.unitWord + " (" + perPass + "/pass)";
+          el("svg-hx-mass").textContent = "GROSS MASS: " + chosen.totalGrossKg.toFixed(1) + " kg (" + chosen.crates + " Crate" + (chosen.crates > 1 ? "s" : "") + ")";
+          el("svg-hx-life").textContent = "TURNAROUND: " + lifeYr.toFixed(1) + " yr Outage";
+
+          /* Update High-Conversion WhatsApp & Email MTO Links */
+          var usMgClause = (chosen.item.alloyGroup === "MG")
+            ? " [US Mg Destinations: FOB Qingdao / EXW Jiaozuo Only]"
+            : "";
+          var summaryLine = "Process: " + demand.processLabel +
+            " | Model: " + chosen.item.sku +
+            " | Qty: " + chosen.qty + " " + chosen.unitWord +
+            " | Total Shipment Gross: " + chosen.totalGrossKg.toFixed(1) + " kg (" + chosen.crates + " Fumigation-Free Plywood Crate" + (chosen.crates > 1 ? "s" : "") + " <= 1,500 kg)" +
+            " | Outage Interval: " + lifeYr.toFixed(1) + " yr" + usMgClause;
+          el("cta-live-summary").textContent = summaryLine;
+
+          var waMsg = "Hello CathPro Foundry Desk, please quote Industrial MTO:\n" +
+            "- Process Equipment: " + demand.processLabel + "\n" +
+            "- Electrolyte: ρ = " + rhoCm.toFixed(0) + " ohm-cm, TDS = " + tdsPpm.toFixed(0) + " ppm, Temp = " + tempC.toFixed(0) + " C, pH = " + ph.toFixed(1) + "\n" +
+            "- Selected Anode Model: " + chosen.item.sku + " (" + chosen.item.dims + ", " + chosen.item.grossKg.toFixed(2) + " kg unit gross, " + chosen.item.kah.toFixed(2) + " kAh)\n" +
+            "- Quantity: " + chosen.qty + " " + chosen.unitWord + "\n" +
+            "- Total Shipment Gross Weight: " + chosen.totalGrossKg.toFixed(1) + " kg (" + chosen.crates + " fumigation-free plywood crates <= 1,500 kg/crate)\n" +
+            "- Maintenance Outage Interval: " + lifeYr.toFixed(1) + " years" +
+            (chosen.item.alloyGroup === "MG" ? "\n- Trade Note: FOB Qingdao / EXW Jiaozuo basis for US Mg destinations" : "");
+
+          var waHref = "https://wa.me/8615978781890?text=" + encodeURIComponent(waMsg);
+          el("btn-whatsapp-mto").setAttribute("href", waHref);
+          el("top-wa-link").setAttribute("href", waHref);
+
+          var mailSubj = "Industrial CP MTO Inquiry: " + chosen.qty + " " + chosen.unitWord + " " + chosen.item.sku + " (" + demand.processLabel + ")";
+          var mailHref = "mailto:sales@cathprocp.com?subject=" + encodeURIComponent(mailSubj) + "&body=" + encodeURIComponent(waMsg);
+          el("btn-email-rfq").setAttribute("href", mailHref);
+
+          lastComputedState = {
+            demand: demand,
+            chosen: chosen,
+            rows: rows,
+            lifeYr: lifeYr,
+            rhoCm: rhoCm,
+            tdsPpm: tdsPpm,
+            clPpm: clPpm,
+            ph: ph,
+            tempC: tempC
+          };
+        }
+      }
+
+      function applyPreset(presetKey) {
+        var p = PRESETS[presetKey];
+        if (!p) return;
+
+        var btns = document.querySelectorAll(".preset-btn");
+        for (var i = 0; i < btns.length; i++) {
+          var b = btns[i];
+          b.setAttribute("aria-pressed", b.getAttribute("data-preset") === presetKey ? "true" : "false");
+        }
+
+        el("process_mode").value = p.mode;
+        el("design_life_yr").value = p.life;
+        el("rho_ohm_cm").value = p.rho;
+        el("tds_ppm").value = p.tds;
+        el("chloride_ppm").value = p.cl;
+        el("ph_val").value = p.ph;
+        el("temp_c").value = p.temp;
+        el("alloy_filter").value = p.alloyFilter;
+
+        Object.keys(p).forEach(function (k) {
+          if (el(k) && k !== "mode") {
+            el(k).value = p[k];
+          }
+        });
+
+        selectedSkuId = p.preferredSku;
+        activateSchematicTab(p.schem);
+        runSolver();
+      }
+
+      /* Bind Events */
+      document.querySelectorAll(".preset-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          applyPreset(btn.getAttribute("data-preset"));
+        });
+      });
+
+      el("process_mode").addEventListener("change", function () {
+        var m = el("process_mode").value;
+        if (PRESETS[m]) {
+          selectedSkuId = PRESETS[m].preferredSku;
+          activateSchematicTab(PRESETS[m].schem);
+        }
+        runSolver();
+      });
+
+      el("hx_tubesheet_mat").addEventListener("change", function () {
+        var matMap = { cuni: 480, brass: 430, titanium: 580, duplex: 510 };
+        var v = el("hx_tubesheet_mat").value;
+        if (matMap[v]) el("hx_galv_cd").value = matMap[v];
+        runSolver();
+      });
+
+      el("btn-est-rho").addEventListener("click", function () {
+        var tds = numVal("tds_ppm", 3200, 50, 100000);
+        var temp = numVal("temp_c", 25, 0, 95);
+        var rho25 = 520000.0 / tds;
+        var rhoT = Math.max(12, Math.round(rho25 / (1.0 + 0.02 * (temp - 25.0))));
+        el("rho_ohm_cm").value = rhoT;
+        runSolver();
+      });
+
+      /* Form Validation Timing per Modern Web Guidance: clear error on input, validate on blur */
+      var formEl = el("cp-calc-form");
+      formEl.addEventListener("input", function (ev) {
+        var t = ev.target;
+        if (t && (t.tagName === "INPUT" || t.tagName === "SELECT")) {
+          t.removeAttribute("aria-invalid");
+          runSolver();
+        }
+      });
+
+      formEl.addEventListener("focusout", function (ev) {
+        var t = ev.target;
+        if (t && t.tagName === "INPUT" && !t.checkValidity()) {
+          t.setAttribute("aria-invalid", "true");
+        }
+      });
+
+      formEl.addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        runSolver();
+      });
+
+      /* Tablist Click & Arrow Key Navigation */
+      var tabList = document.querySelector(".schem-tabs");
+      tabList.addEventListener("click", function (ev) {
+        var btn = ev.target.closest(".schem-tab");
+        if (!btn) return;
+        activateSchematicTab(btn.getAttribute("data-target"));
+      });
+
+      tabList.addEventListener("keydown", function (ev) {
+        if (ev.key !== "ArrowRight" && ev.key !== "ArrowLeft") return;
+        var tabs = Array.prototype.slice.call(document.querySelectorAll(".schem-tab"));
+        var idx = tabs.indexOf(document.activeElement);
+        if (idx === -1) return;
+        ev.preventDefault();
+        var nextIdx = (ev.key === "ArrowRight") ? ((idx + 1) % tabs.length) : ((idx - 1 + tabs.length) % tabs.length);
+        tabs[nextIdx].focus();
+        activateSchematicTab(tabs[nextIdx].getAttribute("data-target"));
+      });
+
+      /* Table Row Selection */
+      el("sku-tbody").addEventListener("click", function (ev) {
+        var btn = ev.target.closest(".select-sku-btn");
+        if (!btn) return;
+        selectedSkuId = btn.getAttribute("data-sku");
+        runSolver();
+      });
+
+      /* CSV BOM Export (Strict Single Gross Weight & Crate Basis) */
+      el("btn-export-csv").addEventListener("click", function () {
+        if (!lastComputedState) return;
+        var st = lastComputedState;
+        var lines = [
+          [
+            "Process Equipment",
+            "Electrolyte Resistivity (ohm-cm)",
+            "TDS (ppm)",
+            "Temperature (deg C)",
+            "Outage Life (yr)",
+            "Anode Model",
+            "Supply Role",
+            "Alloy & Standard",
+            "Dimensions (mm)",
+            "Unit Assembly Gross Weight (kg)",
+            "Nominal Unit Capacity (kAh)",
+            "End-of-Life Output I_af (A)",
+            "Required Quantity",
+            "Governing Criterion",
+            "Total Shipment Gross Weight (kg)",
+            "Fumigation-Free Plywood Crates (<=1500 kg gross/crate)",
+            "Official Specification URL"
+          ].join(",")
+        ];
+
+        st.rows.forEach(function (r) {
+          var it = r.item;
+          var cols = [
+            st.demand.processLabel,
+            st.rhoCm.toFixed(0),
+            st.tdsPpm.toFixed(0),
+            st.tempC.toFixed(1),
+            st.lifeYr.toFixed(1),
+            it.sku,
+            it.role,
+            it.std,
+            it.dims,
+            it.grossKg.toFixed(2),
+            it.kah.toFixed(2),
+            r.iAf.toFixed(3),
+            r.qty + " " + r.unitWord,
+            r.govBy,
+            r.totalGrossKg.toFixed(1),
+            r.crates,
+            it.url
+          ].map(function (c) {
+            return '"' + String(c).replace(/"/g, '""') + '"';
+          });
+          lines.push(cols.join(","));
+        });
+
+        var blob = new Blob([lines.join("\r\n")], { type: "text/csv;charset=utf-8;" });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement("a");
+        a.href = url;
+        a.download = "CathPro_Industrial_Mining_HX_Desalination_CP_MTO.csv";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      });
+
+      el("btn-print-pdf").addEventListener("click", function () {
+        window.print();
+      });
+
+      /* Initial Render */
+      applyPreset("mining_thickener");
+    })();
+  </script>
+</body>
+</html>

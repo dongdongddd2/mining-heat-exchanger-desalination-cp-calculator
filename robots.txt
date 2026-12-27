@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dongdongddd2.github.io/mining-heat-exchanger-desalination-cp-calculator/sitemap.xml

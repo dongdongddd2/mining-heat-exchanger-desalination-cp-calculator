@@ -41,10 +41,16 @@
       "nominal_unit_capacity_kah": 22.6,
       "closed_circuit_potential_v": "-1.05 to -1.10 V vs Ag/AgCl/seawater",
       "driving_voltage_v": 0.25,
-      "utilization_factor_u": 0.80,
+      "utilization_factor_u": 0.8,
       "resistance_model": "mccoy_disc",
-      "geom_mm": { "diameter": 300, "thickness": 60 },
-      "process_modes": ["heat_exchanger", "swro_desalination"],
+      "geom_mm": {
+        "diameter": 300,
+        "thickness": 60
+      },
+      "process_modes": [
+        "heat_exchanger",
+        "swro_desalination"
+      ],
       "mounting": "Center bolt-on steel insert or welded flat-bar strap for condenser end covers and pass baffles",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/aluminum-anode-specifications.html"
@@ -61,10 +67,16 @@
       "nominal_unit_capacity_kah": 17.6,
       "closed_circuit_potential_v": "-1.05 to -1.10 V vs Ag/AgCl/seawater",
       "driving_voltage_v": 0.25,
-      "utilization_factor_u": 0.80,
+      "utilization_factor_u": 0.8,
       "resistance_model": "mccoy_disc",
-      "geom_mm": { "diameter": 360, "thickness": 40 },
-      "process_modes": ["heat_exchanger", "swro_desalination"],
+      "geom_mm": {
+        "diameter": 360,
+        "thickness": 40
+      },
+      "process_modes": [
+        "heat_exchanger",
+        "swro_desalination"
+      ],
       "mounting": "Wide-diameter low-profile bolt-on disc for high-velocity condenser channel covers",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/aluminum-anode-specifications.html"
@@ -81,10 +93,16 @@
       "nominal_unit_capacity_kah": 14.6,
       "closed_circuit_potential_v": "-1.05 to -1.10 V vs Ag/AgCl/seawater",
       "driving_voltage_v": 0.25,
-      "utilization_factor_u": 0.80,
+      "utilization_factor_u": 0.8,
       "resistance_model": "mccoy_disc",
-      "geom_mm": { "diameter": 300, "thickness": 40 },
-      "process_modes": ["heat_exchanger", "swro_desalination"],
+      "geom_mm": {
+        "diameter": 300,
+        "thickness": 40
+      },
+      "process_modes": [
+        "heat_exchanger",
+        "swro_desalination"
+      ],
       "mounting": "Bolt-on circular disc for shell-and-tube heat exchanger channel heads",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/aluminum-anode-specifications.html"
@@ -101,10 +119,16 @@
       "nominal_unit_capacity_kah": 8.0,
       "closed_circuit_potential_v": "-1.05 to -1.10 V vs Ag/AgCl/seawater",
       "driving_voltage_v": 0.25,
-      "utilization_factor_u": 0.80,
+      "utilization_factor_u": 0.8,
       "resistance_model": "mccoy_disc",
-      "geom_mm": { "diameter": 205, "thickness": 50 },
-      "process_modes": ["heat_exchanger", "swro_desalination"],
+      "geom_mm": {
+        "diameter": 205,
+        "thickness": 50
+      },
+      "process_modes": [
+        "heat_exchanger",
+        "swro_desalination"
+      ],
       "mounting": "Center bolt-through steel insert casting with EN 10204 3.1 heat traceability",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/models/al4-012-disc-heat-exchanger-aluminum-anode.html"
@@ -121,10 +145,16 @@
       "nominal_unit_capacity_kah": 7.6,
       "closed_circuit_potential_v": "-1.05 to -1.10 V vs Ag/AgCl/seawater",
       "driving_voltage_v": 0.25,
-      "utilization_factor_u": 0.80,
+      "utilization_factor_u": 0.8,
       "resistance_model": "mccoy_disc",
-      "geom_mm": { "diameter": 200, "thickness": 50 },
-      "process_modes": ["heat_exchanger", "swro_desalination"],
+      "geom_mm": {
+        "diameter": 200,
+        "thickness": 50
+      },
+      "process_modes": [
+        "heat_exchanger",
+        "swro_desalination"
+      ],
       "mounting": "Center stud or bolt-through mounting for medium process heat exchangers",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/aluminum-anode-specifications.html"
@@ -141,10 +171,15 @@
       "nominal_unit_capacity_kah": 6.6,
       "closed_circuit_potential_v": "-1.05 to -1.10 V vs Ag/AgCl/seawater",
       "driving_voltage_v": 0.25,
-      "utilization_factor_u": 0.80,
+      "utilization_factor_u": 0.8,
       "resistance_model": "mccoy_disc",
-      "geom_mm": { "diameter": 180, "thickness": 50 },
-      "process_modes": ["heat_exchanger"],
+      "geom_mm": {
+        "diameter": 180,
+        "thickness": 50
+      },
+      "process_modes": [
+        "heat_exchanger"
+      ],
       "mounting": "Compact bolt-on disc for multi-pass return bonnets and auxiliary coolers",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/aluminum-anode-specifications.html"
@@ -161,10 +196,15 @@
       "nominal_unit_capacity_kah": 4.6,
       "closed_circuit_potential_v": "-1.05 to -1.10 V vs Ag/AgCl/seawater",
       "driving_voltage_v": 0.25,
-      "utilization_factor_u": 0.80,
+      "utilization_factor_u": 0.8,
       "resistance_model": "mccoy_disc",
-      "geom_mm": { "diameter": 120, "thickness": 100 },
-      "process_modes": ["heat_exchanger"],
+      "geom_mm": {
+        "diameter": 120,
+        "thickness": 100
+      },
+      "process_modes": [
+        "heat_exchanger"
+      ],
       "mounting": "Cylindrical boss disc for small-bore lube-oil coolers and sea strainers",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/aluminum-anode-specifications.html"
@@ -178,13 +218,20 @@
       "governing_standard": "ASTM B418 / MIL-DTL-18001L / DNV-RP-B401",
       "dimensions_mm": "Ø279 × 25",
       "gross_mass_kg": 11.55,
-      "nominal_unit_capacity_kah": 8.50,
+      "nominal_unit_capacity_kah": 8.5,
       "closed_circuit_potential_v": "-1.00 to -1.05 V vs Ag/AgCl/seawater",
       "driving_voltage_v": 0.25,
-      "utilization_factor_u": 0.80,
+      "utilization_factor_u": 0.8,
       "resistance_model": "mccoy_disc",
-      "geom_mm": { "diameter": 279, "thickness": 25 },
-      "process_modes": ["heat_exchanger", "swro_desalination", "mining_thickener"],
+      "geom_mm": {
+        "diameter": 279,
+        "thickness": 25
+      },
+      "process_modes": [
+        "heat_exchanger",
+        "swro_desalination",
+        "mining_thickener"
+      ],
       "mounting": "Bolt-on circular disc for power condenser waterboxes and desalination intakes (<= 50 deg C)",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/zinc-anode-specifications.html"
@@ -201,10 +248,17 @@
       "nominal_unit_capacity_kah": 5.69,
       "closed_circuit_potential_v": "-1.00 to -1.05 V vs Ag/AgCl/seawater",
       "driving_voltage_v": 0.25,
-      "utilization_factor_u": 0.80,
+      "utilization_factor_u": 0.8,
       "resistance_model": "mccoy_disc",
-      "geom_mm": { "diameter": 229, "thickness": 25 },
-      "process_modes": ["heat_exchanger", "swro_desalination", "mining_thickener"],
+      "geom_mm": {
+        "diameter": 229,
+        "thickness": 25
+      },
+      "process_modes": [
+        "heat_exchanger",
+        "swro_desalination",
+        "mining_thickener"
+      ],
       "mounting": "Bolt-on circular disc for large heat exchanger waterboxes and pump sumps (<= 50 deg C)",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/zinc-anode-specifications.html"
@@ -217,14 +271,19 @@
       "alloy_system": "ASTM B418 Type I (UNS Z32120) or Type II (UNS Z13000 Cd-Free) Zinc",
       "governing_standard": "ASTM B418 / MIL-DTL-18001L / DNV-RP-B401",
       "dimensions_mm": "Ø152 × 25",
-      "gross_mass_kg": 3.50,
+      "gross_mass_kg": 3.5,
       "nominal_unit_capacity_kah": 2.57,
       "closed_circuit_potential_v": "-1.00 to -1.05 V vs Ag/AgCl/seawater",
       "driving_voltage_v": 0.25,
-      "utilization_factor_u": 0.80,
+      "utilization_factor_u": 0.8,
       "resistance_model": "mccoy_disc",
-      "geom_mm": { "diameter": 152, "thickness": 25 },
-      "process_modes": ["heat_exchanger"],
+      "geom_mm": {
+        "diameter": 152,
+        "thickness": 25
+      },
+      "process_modes": [
+        "heat_exchanger"
+      ],
       "mounting": "6-inch circular condenser disc for seawater cooling internals (<= 50 deg C)",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/zinc-anode-specifications.html"
@@ -241,10 +300,15 @@
       "nominal_unit_capacity_kah": 1.72,
       "closed_circuit_potential_v": "-1.00 to -1.05 V vs Ag/AgCl/seawater",
       "driving_voltage_v": 0.25,
-      "utilization_factor_u": 0.80,
+      "utilization_factor_u": 0.8,
       "resistance_model": "mccoy_disc",
-      "geom_mm": { "diameter": 127, "thickness": 25 },
-      "process_modes": ["heat_exchanger"],
+      "geom_mm": {
+        "diameter": 127,
+        "thickness": 25
+      },
+      "process_modes": [
+        "heat_exchanger"
+      ],
       "mounting": "5-inch circular disc for condenser and distiller boxes (<= 50 deg C)",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/zinc-anode-specifications.html"
@@ -261,10 +325,15 @@
       "nominal_unit_capacity_kah": 1.13,
       "closed_circuit_potential_v": "-1.00 to -1.05 V vs Ag/AgCl/seawater",
       "driving_voltage_v": 0.25,
-      "utilization_factor_u": 0.80,
+      "utilization_factor_u": 0.8,
       "resistance_model": "mccoy_disc",
-      "geom_mm": { "diameter": 102, "thickness": 25 },
-      "process_modes": ["heat_exchanger"],
+      "geom_mm": {
+        "diameter": 102,
+        "thickness": 25
+      },
+      "process_modes": [
+        "heat_exchanger"
+      ],
       "mounting": "4-inch circular disc for compact heat-exchanger end covers (<= 50 deg C)",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/zinc-anode-specifications.html"
@@ -278,13 +347,19 @@
       "governing_standard": "ASTM B418 / MIL-DTL-18001L / DNV-RP-B401",
       "dimensions_mm": "152 × 152 × 25",
       "gross_mass_kg": 4.35,
-      "nominal_unit_capacity_kah": 3.20,
+      "nominal_unit_capacity_kah": 3.2,
       "closed_circuit_potential_v": "-1.00 to -1.05 V vs Ag/AgCl/seawater",
       "driving_voltage_v": 0.25,
-      "utilization_factor_u": 0.80,
+      "utilization_factor_u": 0.8,
       "resistance_model": "mccoy_flush",
-      "geom_mm": { "length": 152, "width": 152, "height": 25 },
-      "process_modes": ["heat_exchanger"],
+      "geom_mm": {
+        "length": 152,
+        "width": 152,
+        "height": 25
+      },
+      "process_modes": [
+        "heat_exchanger"
+      ],
       "mounting": "Pipe core / center bushing square slab for condenser and waterbox internals",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/zinc-anode-specifications.html"
@@ -301,10 +376,15 @@
       "nominal_unit_capacity_kah": 8.19,
       "closed_circuit_potential_v": "-1.00 to -1.05 V vs Ag/AgCl/seawater",
       "driving_voltage_v": 0.25,
-      "utilization_factor_u": 0.80,
+      "utilization_factor_u": 0.8,
       "resistance_model": "mccoy_disc",
-      "geom_mm": { "diameter": 220, "thickness": 25 },
-      "process_modes": ["heat_exchanger"],
+      "geom_mm": {
+        "diameter": 220,
+        "thickness": 25
+      },
+      "process_modes": [
+        "heat_exchanger"
+      ],
       "mounting": "Semi-circular slab fitted beside pass partition baffles in divided condenser waterboxes",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/zinc-anode-specifications.html"
@@ -323,8 +403,15 @@
       "driving_voltage_v": 0.25,
       "utilization_factor_u": 0.85,
       "resistance_model": "dwight_standoff",
-      "geom_mm": { "length": 356, "width": 38, "height": 38 },
-      "process_modes": ["heat_exchanger", "mining_thickener"],
+      "geom_mm": {
+        "length": 356,
+        "width": 38,
+        "height": 38
+      },
+      "process_modes": [
+        "heat_exchanger",
+        "mining_thickener"
+      ],
       "mounting": "ASTM A524 / EN 10305-1 seamless steel pipe core for waterbox internal brackets",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/zinc-anode-specifications.html"
@@ -343,8 +430,16 @@
       "driving_voltage_v": 0.25,
       "utilization_factor_u": 0.85,
       "resistance_model": "mccoy_flush",
-      "geom_mm": { "length": 356, "width": 76, "height": 44 },
-      "process_modes": ["heat_exchanger", "mining_thickener", "swro_desalination"],
+      "geom_mm": {
+        "length": 356,
+        "width": 76,
+        "height": 44
+      },
+      "process_modes": [
+        "heat_exchanger",
+        "mining_thickener",
+        "swro_desalination"
+      ],
       "mounting": "ASTM A36 projecting steel straps for weld-on or bolted tank and waterbox walls",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/zinc-anode-specifications.html"
@@ -363,8 +458,16 @@
       "driving_voltage_v": 0.25,
       "utilization_factor_u": 0.85,
       "resistance_model": "mccoy_flush",
-      "geom_mm": { "length": 305, "width": 152, "height": 32 },
-      "process_modes": ["mining_thickener", "swro_desalination", "heat_exchanger"],
+      "geom_mm": {
+        "length": 305,
+        "width": 152,
+        "height": 32
+      },
+      "process_modes": [
+        "mining_thickener",
+        "swro_desalination",
+        "heat_exchanger"
+      ],
       "mounting": "Projecting steel straps (weld-on or drilled) for clarifier shells and sumps",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/zinc-anode-specifications.html"
@@ -383,8 +486,15 @@
       "driving_voltage_v": 0.25,
       "utilization_factor_u": 0.85,
       "resistance_model": "mccoy_flush",
-      "geom_mm": { "length": 305, "width": 152, "height": 64 },
-      "process_modes": ["mining_thickener", "swro_desalination"],
+      "geom_mm": {
+        "length": 305,
+        "width": 152,
+        "height": 64
+      },
+      "process_modes": [
+        "mining_thickener",
+        "swro_desalination"
+      ],
       "mounting": "Heavy-duty projecting steel straps for thickener walls and brine intake basins",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/zinc-anode-specifications.html"
@@ -397,14 +507,21 @@
       "alloy_system": "ASTM B418 Type I (UNS Z32120) / MIL-DTL-18001L Zinc",
       "governing_standard": "ASTM B418 Type I / MIL-DTL-18001L / DNV-RP-B401",
       "dimensions_mm": "550 × 65 × 55 (Streamlined Bar Ref.)",
-      "gross_mass_kg": 11.40,
+      "gross_mass_kg": 11.4,
       "nominal_unit_capacity_kah": 8.19,
       "closed_circuit_potential_v": "-1.03 V vs Ag/AgCl/seawater",
       "driving_voltage_v": 0.25,
       "utilization_factor_u": 0.85,
       "resistance_model": "dwight_standoff",
-      "geom_mm": { "length": 550, "width": 65, "height": 55 },
-      "process_modes": ["mining_thickener", "swro_desalination"],
+      "geom_mm": {
+        "length": 550,
+        "width": 65,
+        "height": 55
+      },
+      "process_modes": [
+        "mining_thickener",
+        "swro_desalination"
+      ],
       "mounting": "Galvanized U-bolt or weld-on flat strap for tubular rake arms and pump columns",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/models/zn23-001-ubolt-ballast-zinc-anode.html"
@@ -423,8 +540,15 @@
       "driving_voltage_v": 0.25,
       "utilization_factor_u": 0.85,
       "resistance_model": "mccoy_flush",
-      "geom_mm": { "length": 500, "width": 125, "height": 130 },
-      "process_modes": ["swro_desalination", "mining_thickener"],
+      "geom_mm": {
+        "length": 500,
+        "width": 125,
+        "height": 130
+      },
+      "process_modes": [
+        "swro_desalination",
+        "mining_thickener"
+      ],
       "mounting": "Weld-on steel flat-bar strap for SWRO brine blowdown sumps and saline thickener walls",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/aluminum-anode-specifications.html"
@@ -443,8 +567,15 @@
       "driving_voltage_v": 0.25,
       "utilization_factor_u": 0.85,
       "resistance_model": "mccoy_flush",
-      "geom_mm": { "length": 1500, "width": 70, "height": 70 },
-      "process_modes": ["swro_desalination", "mining_thickener"],
+      "geom_mm": {
+        "length": 1500,
+        "width": 70,
+        "height": 70
+      },
+      "process_modes": [
+        "swro_desalination",
+        "mining_thickener"
+      ],
       "mounting": "Low-drag slender bar for seawater intake screen guides, pump caissons, and rake trusses",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/aluminum-anode-specifications.html"
@@ -463,8 +594,15 @@
       "driving_voltage_v": 0.25,
       "utilization_factor_u": 0.85,
       "resistance_model": "mccoy_flush",
-      "geom_mm": { "length": 500, "width": 120, "height": 120 },
-      "process_modes": ["swro_desalination", "mining_thickener"],
+      "geom_mm": {
+        "length": 500,
+        "width": 120,
+        "height": 120
+      },
+      "process_modes": [
+        "swro_desalination",
+        "mining_thickener"
+      ],
       "mounting": "Weld-on flat-bar mounting for SWRO intake chambers and saline process vessels",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/aluminum-anode-specifications.html"
@@ -483,8 +621,15 @@
       "driving_voltage_v": 0.25,
       "utilization_factor_u": 0.85,
       "resistance_model": "mccoy_flush",
-      "geom_mm": { "length": 1000, "width": 68.5, "height": 68 },
-      "process_modes": ["swro_desalination", "mining_thickener"],
+      "geom_mm": {
+        "length": 1000,
+        "width": 68.5,
+        "height": 68
+      },
+      "process_modes": [
+        "swro_desalination",
+        "mining_thickener"
+      ],
       "mounting": "Slim 1-meter flush bar for travelling band screen frames and saline rake arms",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/aluminum-anode-specifications.html"
@@ -503,8 +648,15 @@
       "driving_voltage_v": 0.25,
       "utilization_factor_u": 0.85,
       "resistance_model": "mccoy_flush",
-      "geom_mm": { "length": 800, "width": 65, "height": 65 },
-      "process_modes": ["swro_desalination", "mining_thickener"],
+      "geom_mm": {
+        "length": 800,
+        "width": 65,
+        "height": 65
+      },
+      "process_modes": [
+        "swro_desalination",
+        "mining_thickener"
+      ],
       "mounting": "Low-profile weld-on strap for vertical pump columns and brine header spools",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/aluminum-anode-specifications.html"
@@ -521,10 +673,17 @@
       "nominal_unit_capacity_kah": 44.0,
       "closed_circuit_potential_v": "-1.05 to -1.10 V vs Ag/AgCl/seawater",
       "driving_voltage_v": 0.25,
-      "utilization_factor_u": 0.90,
+      "utilization_factor_u": 0.9,
       "resistance_model": "dwight_standoff",
-      "geom_mm": { "length": 500, "width": 125, "height": 130 },
-      "process_modes": ["swro_desalination", "mining_thickener"],
+      "geom_mm": {
+        "length": 500,
+        "width": 125,
+        "height": 130
+      },
+      "process_modes": [
+        "swro_desalination",
+        "mining_thickener"
+      ],
       "mounting": "Tubular pipe core or offset stand-off bracket for open intake bays and brine basins",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/aluminum-anode-specifications.html"
@@ -541,10 +700,16 @@
       "nominal_unit_capacity_kah": 66.0,
       "closed_circuit_potential_v": "-1.05 to -1.10 V vs Ag/AgCl/seawater",
       "driving_voltage_v": 0.25,
-      "utilization_factor_u": 0.90,
+      "utilization_factor_u": 0.9,
       "resistance_model": "dwight_standoff",
-      "geom_mm": { "length": 750, "width": 125, "height": 130 },
-      "process_modes": ["swro_desalination"],
+      "geom_mm": {
+        "length": 750,
+        "width": 125,
+        "height": 130
+      },
+      "process_modes": [
+        "swro_desalination"
+      ],
       "mounting": "Tubular pipe core stand-off mounting for deep seawater intake forebays",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/aluminum-anode-specifications.html"
@@ -561,10 +726,16 @@
       "nominal_unit_capacity_kah": 104.0,
       "closed_circuit_potential_v": "-1.05 to -1.10 V vs Ag/AgCl/seawater",
       "driving_voltage_v": 0.25,
-      "utilization_factor_u": 0.90,
+      "utilization_factor_u": 0.9,
       "resistance_model": "dwight_standoff",
-      "geom_mm": { "length": 1250, "width": 125, "height": 130 },
-      "process_modes": ["swro_desalination"],
+      "geom_mm": {
+        "length": 1250,
+        "width": 125,
+        "height": 130
+      },
+      "process_modes": [
+        "swro_desalination"
+      ],
       "mounting": "Slender 1.25 m stand-off pipe-core anode for long-life SWRO coastal intake structures",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
       "page_url": "https://www.cathprocp.com/aluminum-anode-specifications.html"
@@ -578,13 +749,22 @@
       "governing_standard": "ASTM B843 / ASTM G97 / EN 12438",
       "dimensions_mm": "560 × 127 × 127 (Trapezoid Ref.)",
       "gross_mass_kg": 14.0,
-      "nominal_unit_capacity_kah": 15.40,
+      "nominal_unit_capacity_kah": 15.4,
       "closed_circuit_potential_v": "-1.55 V (AZ63B) / -1.70 V (M1C) vs Cu/CuSO4",
-      "driving_voltage_v": 0.70,
+      "driving_voltage_v": 0.7,
       "utilization_factor_u": 0.85,
       "resistance_model": "dwight_standoff",
-      "geom_mm": { "length": 560, "width": 127, "height": 127, "col_len": 760, "col_dia": 203 },
-      "process_modes": ["mining_thickener", "mining_pipeline"],
+      "geom_mm": {
+        "length": 560,
+        "width": 127,
+        "height": 127,
+        "col_len": 760,
+        "col_dia": 203
+      },
+      "process_modes": [
+        "mining_thickener",
+        "mining_pipeline"
+      ],
       "mounting": "Centralized galvanized steel rod core for thickener tank shells, rake arms, or trench beds",
       "us_trade_note": "US destinations strictly FOB Qingdao or EXW Jiaozuo only (US AD/CVD duties for importer's account)",
       "page_url": "https://www.cathprocp.com/models/mg14-009-14kg-trapezoid-magnesium-anode.html"
@@ -598,13 +778,22 @@
       "governing_standard": "ASTM B843 / ASTM G97 / EN 12438",
       "dimensions_mm": "830 × 135 × 135 (Heavy Trapezoid Ref.)",
       "gross_mass_kg": 22.0,
-      "nominal_unit_capacity_kah": 24.20,
+      "nominal_unit_capacity_kah": 24.2,
       "closed_circuit_potential_v": "-1.55 V (AZ63B) / -1.70 V (M1C) vs Cu/CuSO4",
-      "driving_voltage_v": 0.70,
+      "driving_voltage_v": 0.7,
       "utilization_factor_u": 0.85,
       "resistance_model": "dwight_standoff",
-      "geom_mm": { "length": 830, "width": 135, "height": 135, "col_len": 1030, "col_dia": 220 },
-      "process_modes": ["mining_thickener", "mining_pipeline"],
+      "geom_mm": {
+        "length": 830,
+        "width": 135,
+        "height": 135,
+        "col_len": 1030,
+        "col_dia": 220
+      },
+      "process_modes": [
+        "mining_thickener",
+        "mining_pipeline"
+      ],
       "mounting": "Galvanized steel core insert for extended-outage mining thickeners and trunk pipelines",
       "us_trade_note": "US destinations strictly FOB Qingdao or EXW Jiaozuo only (US AD/CVD duties for importer's account)",
       "page_url": "https://www.cathprocp.com/models/hy-mg-s22-22kg-trapezoid-magnesium-anode.html"
@@ -620,11 +809,20 @@
       "gross_mass_kg": 14.5,
       "nominal_unit_capacity_kah": 15.95,
       "closed_circuit_potential_v": "-1.50 to -1.55 V (AZ63B) / -1.70 V (M1C) vs Cu/CuSO4",
-      "driving_voltage_v": 0.70,
+      "driving_voltage_v": 0.7,
       "utilization_factor_u": 0.85,
       "resistance_model": "dwight_standoff",
-      "geom_mm": { "length": 535, "width": 127, "height": 127, "col_len": 735, "col_dia": 203 },
-      "process_modes": ["mining_thickener", "mining_pipeline"],
+      "geom_mm": {
+        "length": 535,
+        "width": 127,
+        "height": 127,
+        "col_len": 735,
+        "col_dia": 203
+      },
+      "process_modes": [
+        "mining_thickener",
+        "mining_pipeline"
+      ],
       "mounting": "Galvanized steel strap core 20 × 2.0 mm for clarifier walls and rake columns",
       "us_trade_note": "US destinations strictly FOB Qingdao or EXW Jiaozuo only (US AD/CVD duties for importer's account)",
       "page_url": "https://www.cathprocp.com/magnesium-anode-specifications.html"
@@ -640,11 +838,20 @@
       "gross_mass_kg": 21.8,
       "nominal_unit_capacity_kah": 23.98,
       "closed_circuit_potential_v": "-1.50 to -1.55 V (AZ63B) / -1.70 V (M1C) vs Cu/CuSO4",
-      "driving_voltage_v": 0.70,
+      "driving_voltage_v": 0.7,
       "utilization_factor_u": 0.85,
       "resistance_model": "dwight_standoff",
-      "geom_mm": { "length": 795, "width": 127, "height": 127, "col_len": 995, "col_dia": 203 },
-      "process_modes": ["mining_thickener", "mining_pipeline"],
+      "geom_mm": {
+        "length": 795,
+        "width": 127,
+        "height": 127,
+        "col_len": 995,
+        "col_dia": 203
+      },
+      "process_modes": [
+        "mining_thickener",
+        "mining_pipeline"
+      ],
       "mounting": "Galvanized steel strap core 20 × 2.0 mm for heavy concentrator clarifiers",
       "us_trade_note": "US destinations strictly FOB Qingdao or EXW Jiaozuo only (US AD/CVD duties for importer's account)",
       "page_url": "https://www.cathprocp.com/magnesium-anode-specifications.html"
@@ -663,8 +870,13 @@
       "driving_voltage_v": 0.85,
       "utilization_factor_u": 0.85,
       "resistance_model": "dwight_vertical_soil",
-      "geom_mm": { "col_len": 864, "col_dia": 191 },
-      "process_modes": ["mining_pipeline"],
+      "geom_mm": {
+        "col_len": 864,
+        "col_dia": 191
+      },
+      "process_modes": [
+        "mining_pipeline"
+      ],
       "mounting": "Potted recess with 3.0 m #12 AWG copper lead wire for buried pipeline groundbeds",
       "us_trade_note": "US destinations strictly FOB Qingdao or EXW Jiaozuo only (US AD/CVD duties for importer's account)",
       "page_url": "https://www.cathprocp.com/prepackaged-magnesium-anodes.html"
@@ -683,8 +895,13 @@
       "driving_voltage_v": 0.85,
       "utilization_factor_u": 0.85,
       "resistance_model": "dwight_vertical_soil",
-      "geom_mm": { "col_len": 950, "col_dia": 220 },
-      "process_modes": ["mining_pipeline"],
+      "geom_mm": {
+        "col_len": 950,
+        "col_dia": 220
+      },
+      "process_modes": [
+        "mining_pipeline"
+      ],
       "mounting": "Potted recess with 3.0 m #12 AWG copper lead wire for slurry & water trunklines",
       "us_trade_note": "US destinations strictly FOB Qingdao or EXW Jiaozuo only (US AD/CVD duties for importer's account)",
       "page_url": "https://www.cathprocp.com/prepackaged-magnesium-anodes.html"
@@ -703,8 +920,13 @@
       "driving_voltage_v": 0.85,
       "utilization_factor_u": 0.85,
       "resistance_model": "dwight_vertical_soil",
-      "geom_mm": { "col_len": 1150, "col_dia": 225 },
-      "process_modes": ["mining_pipeline"],
+      "geom_mm": {
+        "col_len": 1150,
+        "col_dia": 225
+      },
+      "process_modes": [
+        "mining_pipeline"
+      ],
       "mounting": "Potted recess with 3.0 m #12 AWG copper lead wire for 15-to-25 year pipeline beds",
       "us_trade_note": "US destinations strictly FOB Qingdao or EXW Jiaozuo only (US AD/CVD duties for importer's account)",
       "page_url": "https://www.cathprocp.com/prepackaged-magnesium-anodes.html"
@@ -713,7 +935,7 @@
       "sku": "AZ63B-17D3",
       "alloy_code": "MG_STD",
       "product_family": "Prepackaged Standard-Potential AZ63B Magnesium Anode",
-      "supply_role": "Supplier (Documented Project Package)",
+      "supply_role": "Manufacturer (Direct Foundry)",
       "alloy_system": "ASTM B843 AZ63B (H1C) Mg-6Al-3Zn + 75/20/5 Gypsum-Bentonite Backfill",
       "governing_standard": "ASTM B843 / ASTM G97 / ISO 15589-1",
       "dimensions_mm": "Bag Ø191 × 864",
@@ -723,8 +945,13 @@
       "driving_voltage_v": 0.65,
       "utilization_factor_u": 0.85,
       "resistance_model": "dwight_vertical_soil",
-      "geom_mm": { "col_len": 864, "col_dia": 191 },
-      "process_modes": ["mining_pipeline"],
+      "geom_mm": {
+        "col_len": 864,
+        "col_dia": 191
+      },
+      "process_modes": [
+        "mining_pipeline"
+      ],
       "mounting": "Prepackaged assembly for low-to-medium resistivity mining soil (< 2,000 ohm-cm)",
       "us_trade_note": "US destinations strictly FOB Qingdao or EXW Jiaozuo only (US AD/CVD duties for importer's account)",
       "page_url": "https://www.cathprocp.com/models/az63b-17d3-standard-magnesium-anode.html"
@@ -737,17 +964,23 @@
       "alloy_system": "ASTM B418 Type II High-Purity Cd-Free Zinc (UNS Z13000, Fe <= 0.0014%)",
       "governing_standard": "ASTM B418 Type II / AMPP SP0177 / ISO 15589-1",
       "dimensions_mm": "15.88 × 22.23 × 61,000 (61 m Coil)",
-      "gross_mass_kg": 108.9,
       "nominal_unit_capacity_kah": 80.52,
       "closed_circuit_potential_v": "-1.10 V vs Cu/CuSO4",
       "driving_voltage_v": 0.25,
       "utilization_factor_u": 0.85,
       "resistance_model": "dwight_horizontal_ribbon",
-      "geom_mm": { "coil_len_m": 61.0, "equiv_dia_m": 0.019 },
-      "process_modes": ["mining_pipeline"],
+      "geom_mm": {
+        "coil_len_m": 61.0,
+        "equiv_dia_m": 0.019
+      },
+      "process_modes": [
+        "mining_pipeline"
+      ],
       "mounting": "Co-extruded 3.43 mm galvanized steel wire core laid parallel in low-resistivity pipeline trenches",
       "us_trade_note": "Standard EXW / FOB / CFR / CIF export terms available",
-      "page_url": "https://www.cathprocp.com/models/zinc-ribbon-16x22-plus-astm-b418.html"
+      "page_url": "https://www.cathprocp.com/models/zinc-ribbon-16x22-plus-astm-b418.html",
+      "coil_gross_mass_kg": 108.9,
+      "gross_mass_kg_per_m": 1.78
     }
   ]
 }
